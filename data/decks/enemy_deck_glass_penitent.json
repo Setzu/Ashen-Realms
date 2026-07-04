@@ -1,0 +1,28 @@
+{
+  "id": "enemy_deck_glass_penitent",
+  "name": "Liturgie Réparatrice du Verre",
+  "side": "enemy",
+  "modifiable": false,
+  "card_ids": [
+    "enemy_cleric_mend",
+    "enemy_cleric_mend",
+    "enemy_cleric_mend",
+    "enemy_cleric_mend",
+    "enemy_cleric_mend",
+    "enemy_cleric_mend",
+    "enemy_cleric_benediction",
+    "enemy_cleric_benediction",
+    "enemy_cleric_smite",
+    "enemy_cleric_smite",
+    "enemy_cleric_smite",
+    "enemy_cleric_smite",
+    "enemy_cleric_smite",
+    "enemy_cleric_smite",
+    "enemy_cleric_judgment",
+    "enemy_cleric_judgment",
+    "enemy_cleric_judgment",
+    "enemy_cleric_judgment",
+    "enemy_cleric_reliquary",
+    "enemy_cleric_reliquary"
+  ]
+}

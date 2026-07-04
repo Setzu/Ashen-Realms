@@ -1,0 +1,73 @@
+{
+  "relational_model": {
+    "primary_key": "Every entity has a globally stable string id",
+    "foreign_key_suffix": "All relations use fields ending in _id or _ids",
+    "single_source_of_truth": "An entity definition exists in exactly one catalog"
+  },
+  "catalogs": {
+    "cards.json": {
+      "primary_key": "id",
+      "description": "Unique catalog for player cards, Hero cards and enemy cards",
+      "required_fields": ["id", "side", "nom", "type"],
+      "side": "player | enemy",
+      "type": "Heros | Sort | Arme | Armure | Talisman"
+    },
+    "decks/*.json": {
+      "primary_key": "id",
+      "description": "One file per deck",
+      "required_fields": ["id", "side", "modifiable", "card_ids"],
+      "foreign_keys": {
+        "hero_id": "cards.json.id where type = Heros and side = player",
+        "card_ids": "cards.json.id"
+      }
+    },
+    "boosters.json": {
+      "primary_key": "id",
+      "foreign_keys": {
+        "card_ids": "cards.json.id where side = player"
+      }
+    },
+    "roles.json": {
+      "primary_key": "id",
+      "description": "Enemy AI role profiles and utility weights"
+    },
+    "monsters.json": {
+      "primary_key": "id",
+      "foreign_keys": {
+        "deck_id": "decks/*.json.id where side = enemy",
+        "role_id": "roles.json.id",
+        "malus_donjon[].monster_id": "monsters.json.id"
+      }
+    },
+    "dungeons.json": {
+      "primary_key": "id",
+      "foreign_keys": {
+        "encounters[].monster_id": "monsters.json.id",
+        "boss_id": "monsters.json.id"
+      }
+    },
+    "dungeon_events.json": {
+      "primary_key": "id",
+      "foreign_keys": {
+        "monster_id": "monsters.json.id"
+      }
+    },
+    "statuses.json": {
+      "primary_key": "id"
+    },
+    "combat_boards.json": {
+      "primary_key": "id"
+    }
+  },
+  "card_rules": {
+    "rarities": ["common", "uncommon", "rare", "legendary", "primordial"],
+    "primordial_type": "Heros only",
+    "default_resource_value_by_non_hero_rarity": {
+      "common": 1,
+      "uncommon": 2,
+      "rare": 3,
+      "legendary": 4
+    },
+    "effect_types": ["degats", "soin", "statut", "retrait_statut", "pioche", "ressource", "attaque", "initiative", "armure", "reinitialisation_defense"]
+  }
+}

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://7pkutru2c6l3"]
+
+[ext_resource type="Script" uid="uid://by6ey1wyjit8a" path="res://scripts/tools/CardGenerator.gd" id="1_cgenerator"]
+
+[node name="CardGenerator" type="Control" unique_id=1445130688]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cgenerator")

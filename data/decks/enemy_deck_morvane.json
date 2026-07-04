@@ -1,0 +1,28 @@
+{
+  "id": "enemy_deck_morvane",
+  "name": "Drain Funéraire de Morvane",
+  "side": "enemy",
+  "modifiable": false,
+  "card_ids": [
+    "enemy_soul_siphon",
+    "enemy_soul_siphon",
+    "enemy_soul_siphon",
+    "enemy_soul_siphon",
+    "enemy_soul_siphon",
+    "enemy_soul_siphon",
+    "enemy_grave_leech",
+    "enemy_grave_leech",
+    "enemy_grave_leech",
+    "enemy_grave_leech",
+    "enemy_death_tithe",
+    "enemy_death_tithe",
+    "enemy_death_tithe",
+    "enemy_death_tithe",
+    "enemy_death_mark",
+    "enemy_death_mark",
+    "enemy_death_mark",
+    "enemy_death_mark",
+    "enemy_marrow_reliquary",
+    "enemy_marrow_reliquary"
+  ]
+}

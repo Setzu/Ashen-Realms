@@ -1,0 +1,17 @@
+{
+	"boosters": {},
+	"braises": 0.0,
+	"collection": {},
+	"completed_dungeons": [],
+	"custom_decks": [],
+	"expedition_tokens": 10,
+	"last_token_refill_unix": 1782943225,
+	"oboles": 0.0,
+	"options": {
+		"fullscreen": false,
+		"master_volume": 1.0,
+		"music_volume": 0.8,
+		"sfx_volume": 0.8
+	},
+	"vestiges": 0.0
+}

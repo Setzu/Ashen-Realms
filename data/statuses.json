@@ -1,0 +1,103 @@
+[
+	{
+		"id": "garde",
+		"nom": "Garde",
+		"description": "Cree un bouclier qui absorbe un certain nombre de blessures. Disparait lorsque le bouclier est epuise.",
+		"gestion": "unique",
+		"duree": -1,
+		"valeur": 1,
+		"decompte": "none",
+		"icone": "res://assets/ui/statuses/status_icons_sheet.png",
+		"region_icone": [0, 0, 341, 341],
+		"callbacks": {
+			"on_before_damage_taken": [{"operation": "absorb_damage", "amount": "value"}]
+		}
+	},
+	{
+		"id": "gel",
+		"nom": "Gel",
+		"description": "Empeche la prochaine attaque automatique.",
+		"gestion": "unique",
+		"duree": 1,
+		"valeur": 0,
+		"utilise_valeur": false,
+		"decompte": "on_turn_end",
+		"icone": "res://assets/ui/statuses/status_icons_sheet.png",
+		"region_icone": [341, 0, 342, 341],
+		"callbacks": {
+			"on_before_attack": [{"operation": "prevent_attack"}],
+			"on_calculate_card_cost": [{"operation": "modify_cost", "amount": 1}]
+		}
+	},
+	{
+		"id": "brulure",
+		"nom": "Brulure",
+		"description": "Reduit l'Attaque de sa valeur.",
+		"gestion": "independent",
+		"duree": 3,
+		"valeur": 1,
+		"decompte": "on_turn_end",
+		"icone": "res://assets/ui/statuses/status_icons_sheet.png",
+		"region_icone": [683, 0, 341, 341],
+		"callbacks": {
+			"on_before_attack": [{"operation": "modify_attack", "amount": "-value"}]
+		}
+	},
+	{
+		"id": "poison",
+		"nom": "Poison",
+		"description": "Inflige des degats directs au debut du tour.",
+		"gestion": "independent",
+		"duree": 3,
+		"valeur": 1,
+		"decompte": "on_turn_start",
+		"icone": "res://assets/ui/statuses/status_icons_sheet.png",
+		"region_icone": [0, 341, 341, 341],
+		"callbacks": {
+			"on_turn_start": [{"operation": "damage_owner", "amount": "value"}]
+		}
+	},
+	{
+		"id": "saignement",
+		"nom": "Saignement",
+		"description": "Inflige des degats chaque fois que le personnage attaque.",
+		"gestion": "independent",
+		"duree": 3,
+		"valeur": 1,
+		"decompte": "on_turn_end",
+		"icone": "res://assets/ui/statuses/status_icons_sheet.png",
+		"region_icone": [341, 341, 342, 341],
+		"callbacks": {
+			"on_card_played": [{"operation": "damage_owner", "amount": "value"}]
+		}
+	},
+	{
+		"id": "fragilite",
+		"nom": "Fragilite",
+		"description": "Augmente les degats recus de sa valeur.",
+		"gestion": "independent",
+		"duree": 2,
+		"valeur": 1,
+		"decompte": "on_turn_end",
+		"icone": "res://assets/ui/statuses/status_icons_sheet.png",
+		"region_icone": [683, 341, 341, 341],
+		"callbacks": {
+			"on_before_damage_taken": [{"operation": "modify_incoming_damage", "amount": "value"}]
+		}
+	},
+	{
+		"id": "egide",
+		"nom": "Égide",
+		"description": "Vous immunise contre tous les statuts ennemis.",
+		"gestion": "unique",
+		"duree": 1,
+		"valeur": 0,
+		"utilise_valeur": false,
+		"decompte": "on_turn_start",
+		"icone": "res://assets/ui/statuses/status_icons_sheet.png",
+		"region_icone": [341, 682, 342, 342],
+		"callbacks": {
+			"on_before_status_received": [{"operation": "prevent_status"}]
+		}
+	}
+]

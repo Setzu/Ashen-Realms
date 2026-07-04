@@ -1,0 +1,314 @@
+[
+  {
+	"id": "dungeon_tutorial",
+	"nom": "Le Premier Brasier",
+	"illustration": "res://assets/backgrounds/bg_dungeon_tutorial.png",
+	"rarity": "common",
+	"description": "Un combat guide pour apprendre les ressources, l'equipement, la defense et les sorts.",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "tutorial"
+	],
+	"type": "Donjon",
+	"locked": false,
+	"difficulty": 0,
+	"tutorial": true,
+	"entry_token_cost": 0,
+	"forced_deck_id": "deck_warden_starter",
+	"encounters": [],
+	"boss_id": "monster_tutorial_effigy",
+	"base_reward": 0,
+	"obole_reward": 0
+  },
+  {
+	"id": "dungeon_initiation",
+	"nom": "Donjon d'Initiation",
+	"illustration": "res://assets/backgrounds/bg_dungeon_initiation.png",
+	"rarity": "common",
+	"description": "Un court parcours pour valider les bases: ressources, pioche, defausse et equipements.",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "initiation"
+	],
+	"type": "Donjon",
+	"locked": false,
+	"difficulty": 1,
+	"encounters": [
+	  {
+		"monster_id": "monster_ash_thrall",
+		"reward": 0,
+		"text": "Une silhouette de cendres s'arrache du sol."
+	  },
+	  {
+		"monster_id": "monster_bone_guard",
+		"reward": 0,
+		"text": "Un garde d'os barre la porte interieure."
+	  }
+	],
+	"boss_id": "monster_crypt_lord",
+	"base_reward": 1
+  },
+  {
+	"id": "dungeon_ashen_archives",
+	"nom": "Archives de la Suie",
+	"illustration": "res://assets/backgrounds/bg_dungeon_ashen_archives.png",
+	"rarity": "rare",
+	"description": "Une bibliotheque sans fond ou les noms oublies continuent de bruler.",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "archives_de_la_suie",
+	"tags": [
+	  "archives",
+	  "cendres",
+      "palier_3"
+	],
+	"type": "Donjon",
+	"locked": false,
+	"difficulty": 3,
+	"encounters": [
+	  {
+		"monster_id": "monster_charred_scribe",
+		"reward": 0,
+		"text": "Une plume de fer raye la pierre avant que le Scribe Calcine ne paraisse."
+	  },
+	  {
+		"monster_id": "monster_blind_librarian",
+		"reward": 0,
+		"text": "Les rayonnages tremblent sous les pas du Bibliothecaire Aveugle."
+	  }
+	],
+	"boss_id": "monster_veyra_last_name_archivist",
+	"base_reward": 1
+  },
+  {
+	"id": "dungeon_drowned_forges",
+	"nom": "Forges Noyees",
+	"illustration": "res://assets/backgrounds/bg_dungeon_drowned_forges.png",
+	"rarity": "rare",
+	"description": "Sous les eaux noires, les fourneaux battent encore comme des coeurs de metal.",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "forges_noyees",
+	"tags": [
+	  "forge",
+	  "eau",
+      "palier_3"
+	],
+	"type": "Donjon",
+	"locked": false,
+	"difficulty": 3,
+	"encounters": [
+	  {
+		"monster_id": "monster_slag_diver",
+		"reward": 0,
+		"text": "Un scaphandre colossal emerge lentement de l'eau fumante."
+	  },
+	  {
+		"monster_id": "monster_molten_eel",
+		"reward": 0,
+		"text": "Une lueur serpentine fend les canaux de refroidissement."
+	  }
+	],
+	"boss_id": "monster_ormok_sunken_hammer",
+	"base_reward": 1
+  },
+  {
+	"id": "dungeon_pale_king_gardens",
+	"nom": "Jardins du Roi Pale",
+	"illustration": "res://assets/backgrounds/bg_dungeon_pale_king_gardens.png",
+	"rarity": "legendary",
+	"description": "Un jardin royal fige sous la lune, ou chaque fleur se nourrit des intrus.",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "jardins_du_roi_pale",
+	"tags": [
+	  "jardin",
+	  "ronces",
+      "palier_4"
+	],
+	"type": "Donjon",
+	"locked": false,
+	"difficulty": 4,
+	"encounters": [
+	  {
+		"monster_id": "monster_ash_gardener",
+		"reward": 0,
+		"text": "Des cisailles rouillees se referment dans le silence du jardin."
+	  },
+	  {
+		"monster_id": "monster_white_thorn_stag",
+		"reward": 0,
+		"text": "Les haies s'ouvrent devant une charge de bois blanc et d'os."
+	  },
+	  {
+		"monster_id": "monster_widow_of_the_vines",
+		"reward": 0,
+		"text": "Les treilles se nouent en huit pattes autour d'une lueur prisonniere."
+	  },
+	  {
+		"monster_id": "monster_funeral_bloom",
+		"reward": 0,
+		"text": "Un bouton d'ivoire s'ouvre dans le bassin noir et arrache ses racines a la vase."
+	  }
+	],
+	"boss_id": "monster_elyndra_root_queen",
+	"base_reward": 1
+  },
+  {
+	"id": "dungeon_ashen_plain",
+	"nom": "Plaine des Cendres",
+	"illustration": "res://assets/backgrounds/bg_dungeon_ashen_plain.jpg",
+	"rarity": "common",
+	"description": "Un donjon ouvert et brutal. Les ennemis sont simples, mais la pression est constante.",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "cendres"
+	],
+	"type": "Donjon",
+	"locked": false,
+	"difficulty": 2,
+	"encounters": [
+	  {
+		"monster_id": "monster_ashen_wanderer",
+		"reward": 0,
+		"text": "Un errant cendre marche contre le vent noir."
+	  },
+	  {
+		"monster_id": "monster_ember_scavenger",
+		"reward": 0,
+		"text": "Un charognard fouille les restes encore fumants."
+	  }
+	],
+	"boss_id": "monster_ignar_ember_guardian",
+	"base_reward": 1
+  },
+  {
+	"id": "dungeon_bone_crypt",
+	"nom": "Crypte des Os",
+	"illustration": "res://assets/backgrounds/bg_dungeon_bone_crypt.jpg",
+	"rarity": "uncommon",
+	"description": "Un donjon defensif ou la defense ennemie force a preparer ses tours.",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "os"
+	],
+	"type": "Donjon",
+	"locked": false,
+	"difficulty": 2,
+	"encounters": [
+	  {
+		"monster_id": "monster_ossuary_stalker",
+		"reward": 0,
+		"text": "Un rodeur effile se detache des alcoves de l'ossuaire."
+	  },
+	  {
+		"monster_id": "monster_marrowshell_sentinel",
+		"reward": 0,
+		"text": "Une sentinelle cuirassee verrouille la crypte de son immense bouclier."
+	  }
+	],
+	"boss_id": "monster_morvane_bone_bishop",
+	"base_reward": 1
+  },
+  {
+	"id": "dungeon_fallen_chapel",
+	"nom": "Chapelle Dechue",
+	"illustration": "res://assets/backgrounds/bg_dungeon_fallen_chapel.png",
+	"rarity": "rare",
+	"description": "Une procession brisee ou la cloche, le verre et le silence composent un office funebre.",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "prototype",
+	"tags": [
+	  "chapelle",
+      "palier_3"
+	],
+	"type": "Donjon",
+	"locked": false,
+	"difficulty": 3,
+	"encounters": [
+	  {
+		"monster_id": "monster_cracked_bell_bearer",
+		"reward": 0,
+		"text": "Le Porte-Cloches Fele fait vibrer les pierres de la nef."
+	  },
+	  {
+		"monster_id": "monster_glass_penitent",
+		"reward": 0,
+		"text": "Le Penitent de Verre avance sous une pluie d'eclats."
+	  }
+	],
+	"boss_id": "monster_voiceless_choir",
+	"base_reward": 1
+  },
+  {
+	"id": "dungeon_black_marsh",
+	"nom": "Marais Noir",
+	"illustration": "res://assets/backgrounds/bg_dungeon_black_marsh.jpg",
+	"rarity": "rare",
+	"description": "Verrouille pour le moment.",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "prototype",
+	"tags": [
+	  "locked",
+      "marais"
+	],
+	"type": "Donjon",
+	"locked": true,
+	"difficulty": 4,
+	"encounters": [],
+	"boss_id": ""
+  },
+  {
+	"id": "dungeon_silent_cathedral",
+	"nom": "Cathedrale Muette",
+	"illustration": "res://assets/backgrounds/bg_dungeon_silent_cathedral.jpg",
+	"rarity": "legendary",
+	"description": "Verrouille pour le moment.",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "prototype",
+	"tags": [
+	  "locked",
+      "cathedrale"
+	],
+	"type": "Donjon",
+	"locked": true,
+	"difficulty": 5,
+	"encounters": [],
+	"boss_id": "monster_aurel_voiceless_knell"
+  },
+  {
+	"id": "dungeon_void_keep",
+	"nom": "Forteresse du Vide",
+	"illustration": "res://assets/backgrounds/bg_dungeon_void_keep.jpg",
+	"rarity": "primordial",
+	"description": "Verrouille pour le moment.",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "prototype",
+	"tags": [
+	  "locked",
+      "vide"
+	],
+	"music": "res://assets/audio/music/void_fortress.mp3",
+	"type": "Donjon",
+	"locked": true,
+	"difficulty": 9,
+	"encounters": [],
+	"boss_id": ""
+  }
+]

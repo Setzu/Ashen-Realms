@@ -1,0 +1,221 @@
+[
+  {
+    "id": "berserker",
+    "max_actions": 4,
+    "pass_bias": 0.0,
+    "score_noise": 0.35,
+    "sacrifice_value_scale": 0.22,
+    "weights": {
+      "damage": 1.6,
+      "defense": 0.35,
+      "healing": 0.45,
+      "draw": 0.7,
+      "resource": 0.7,
+      "buff": 0.8,
+      "control": 0.9,
+      "permanent": 0.5,
+      "sacrifice_cost": 0.55,
+      "overpay": 0.25,
+      "hand_loss": 0.1,
+      "lethal": 50.0
+    },
+    "tag_weights": {
+      "offense": 1.5,
+      "immediate": 0.8,
+      "finisher": 1.0
+    }
+  },
+  {
+    "id": "guardian",
+    "max_actions": 3,
+    "pass_bias": 0.5,
+    "score_noise": 0.15,
+    "sacrifice_value_scale": 0.45,
+    "weights": {
+      "damage": 0.65,
+      "defense": 1.8,
+      "healing": 1.5,
+      "draw": 0.8,
+      "resource": 0.7,
+      "buff": 1.1,
+      "control": 0.8,
+      "permanent": 1.5,
+      "sacrifice_cost": 1.5,
+      "overpay": 0.5,
+      "hand_loss": 0.5,
+      "lethal": 35.0
+    },
+    "tag_weights": {
+      "defense": 1.5,
+      "permanent": 1.0
+    }
+  },
+  {
+    "id": "assassin",
+    "max_actions": 3,
+    "pass_bias": 2.0,
+    "score_noise": 0.2,
+    "sacrifice_value_scale": 0.5,
+    "weights": {
+      "damage": 1.1,
+      "defense": 0.6,
+      "healing": 0.8,
+      "draw": 1.0,
+      "resource": 1.0,
+      "buff": 1.0,
+      "control": 1.1,
+      "permanent": 0.9,
+      "sacrifice_cost": 1.2,
+      "overpay": 0.7,
+      "hand_loss": 0.7,
+      "lethal": 80.0
+    },
+    "tag_weights": {
+      "finisher": 2.0,
+      "setup": 1.0
+    }
+  },
+  {
+    "id": "mage",
+    "max_actions": 4,
+    "pass_bias": 0.5,
+    "score_noise": 0.2,
+    "sacrifice_value_scale": 0.38,
+    "weights": {
+      "damage": 0.9,
+      "defense": 0.8,
+      "healing": 0.8,
+      "draw": 1.5,
+      "resource": 1.4,
+      "buff": 1.2,
+      "control": 1.6,
+      "permanent": 1.2,
+      "sacrifice_cost": 0.9,
+      "overpay": 0.45,
+      "hand_loss": 0.35,
+      "lethal": 45.0
+    },
+    "tag_weights": {
+      "control": 1.2,
+      "setup": 1.0,
+      "permanent": 0.8
+    }
+  },
+  {
+    "id": "corrupteur",
+    "name": "Corrupteur",
+    "description": "Accumule les Statuts avant d'achever une cible affaiblie.",
+    "max_actions": 4,
+    "pass_bias": 0.25,
+    "score_noise": 0.12,
+    "sacrifice_value_scale": 0.34,
+    "weights": {
+      "damage": 1.0,
+      "defense": 0.45,
+      "healing": 0.5,
+      "draw": 0.9,
+      "resource": 1.0,
+      "buff": 0.8,
+      "control": 2.8,
+      "permanent": 0.6,
+      "sacrifice_cost": 0.85,
+      "overpay": 0.4,
+      "hand_loss": 0.25,
+      "lethal": 55.0
+    },
+    "tag_weights": {
+      "control": 1.8,
+      "status": 1.6,
+      "finisher": 0.8
+    }
+  },
+  {
+    "id": "clerc",
+    "name": "Clerc",
+    "description": "Prolonge le combat par les soins, puis gagne avec ses châtiments et ses reliques.",
+    "max_actions": 3,
+    "pass_bias": 0.4,
+    "score_noise": 0.1,
+    "sacrifice_value_scale": 0.42,
+    "weights": {
+      "damage": 1.15,
+      "defense": 1.15,
+      "healing": 2.5,
+      "draw": 0.8,
+      "resource": 0.9,
+      "buff": 1.1,
+      "control": 0.7,
+      "permanent": 1.3,
+      "sacrifice_cost": 1.1,
+      "overpay": 0.45,
+      "hand_loss": 0.4,
+      "lethal": 65.0
+    },
+    "tag_weights": {
+      "offense": 0.7,
+      "finisher": 1.2,
+      "defense": 0.5,
+      "permanent": 0.8
+    }
+  },
+  {
+    "id": "necromancien",
+    "name": "Nécromancien",
+    "description": "Draine les PV adverses pour convertir chaque blessure en survie.",
+    "max_actions": 3,
+    "pass_bias": 0.25,
+    "score_noise": 0.12,
+    "sacrifice_value_scale": 0.38,
+    "weights": {
+      "damage": 1.3,
+      "defense": 0.8,
+      "healing": 1.9,
+      "draw": 0.8,
+      "resource": 0.9,
+      "buff": 1.0,
+      "control": 1.0,
+      "permanent": 1.1,
+      "sacrifice_cost": 0.95,
+      "overpay": 0.4,
+      "hand_loss": 0.3,
+      "lethal": 60.0
+    },
+    "tag_weights": {
+      "drain": 2.0,
+      "offense": 0.8,
+      "finisher": 1.0,
+      "permanent": 0.6
+    }
+  },
+  {
+    "id": "equilibre",
+    "name": "Équilibré",
+    "description": "Evalue la situation sans specialisation et exploite avec la meme attention l'attaque, la defense, le soutien et le controle.",
+    "max_actions": 4,
+    "pass_bias": 0.35,
+    "score_noise": 0.18,
+    "sacrifice_value_scale": 0.4,
+    "weights": {
+      "damage": 1.15,
+      "defense": 1.15,
+      "healing": 1.1,
+      "draw": 1.1,
+      "resource": 1.1,
+      "buff": 1.1,
+      "control": 1.15,
+      "permanent": 1.0,
+      "sacrifice_cost": 1.0,
+      "overpay": 0.45,
+      "hand_loss": 0.35,
+      "lethal": 55.0
+    },
+    "tag_weights": {
+      "offense": 1.0,
+      "defense": 1.0,
+      "control": 1.0,
+      "setup": 1.0,
+      "finisher": 1.0,
+      "permanent": 1.0
+    }
+  }
+]

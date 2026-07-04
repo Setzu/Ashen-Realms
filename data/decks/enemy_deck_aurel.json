@@ -1,0 +1,28 @@
+{
+  "id": "enemy_deck_aurel",
+  "name": "Dernier Glas d'Aurel",
+  "side": "enemy",
+  "modifiable": false,
+  "card_ids": [
+    "enemy_knell",
+    "enemy_knell",
+    "enemy_glass_shard",
+    "enemy_glass_shard",
+    "enemy_silent_weakness",
+    "enemy_silent_weakness",
+    "enemy_silent_weakness",
+    "enemy_resonant_guard",
+    "enemy_silent_refrain",
+    "enemy_echo_idol",
+    "enemy_knell",
+    "enemy_knell",
+    "enemy_glass_shard",
+    "enemy_glass_shard",
+    "enemy_silent_weakness",
+    "enemy_silent_weakness",
+    "enemy_silent_weakness",
+    "enemy_resonant_guard",
+    "enemy_silent_refrain",
+    "enemy_echo_idol"
+  ]
+}

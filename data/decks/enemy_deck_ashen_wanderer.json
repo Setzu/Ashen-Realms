@@ -1,0 +1,28 @@
+{
+  "id": "enemy_deck_ashen_wanderer",
+  "name": "Marche des Cendres",
+  "side": "enemy",
+  "modifiable": false,
+  "card_ids": [
+    "enemy_ash_swipe",
+    "enemy_ash_swipe",
+    "enemy_ember_hook",
+    "enemy_ember_hook",
+    "enemy_cinder_crush",
+    "enemy_ash_guard",
+    "enemy_ash_guard",
+    "enemy_smoldering_bite",
+    "enemy_smoldering_bite",
+    "enemy_ash_feast",
+    "enemy_ash_swipe",
+    "enemy_ash_swipe",
+    "enemy_ember_hook",
+    "enemy_ember_hook",
+    "enemy_cinder_crush",
+    "enemy_ash_guard",
+    "enemy_ash_guard",
+    "enemy_smoldering_bite",
+    "enemy_smoldering_bite",
+    "enemy_ash_feast"
+  ]
+}

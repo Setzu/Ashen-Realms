@@ -1,0 +1,35 @@
+[
+  {
+    "id": "campfire",
+    "nom": "Feu de camp",
+    "probability": 40,
+    "description": "Une halte rare restaure integralement les forces avant de poursuivre.",
+    "illustration": "res://assets/events/event_campfire.png",
+    "heal_percent": 100
+  },
+  {
+    "id": "ambush",
+    "nom": "Embuscade",
+    "probability": 30,
+    "description": "Un adversaire surgit des ombres et agit avant le heros au premier tour.",
+    "illustration": "res://assets/events/event_ambush.png"
+  },
+  {
+    "id": "merchant",
+    "nom": "Marchand itinerant",
+    "probability": 20,
+    "description": "Un colporteur des profondeurs propose trois objets pour la duree du donjon.",
+    "illustration": "res://assets/events/event_merchant.png",
+    "inventory_size": 3
+  },
+  {
+    "id": "eclipse_herald",
+    "nom": "Le Heraut de l'Eclipse",
+    "probability": 10,
+    "description": "Un executeur celeste surpuissant traverse les murs du donjon sous un soleil noir.",
+    "illustration": "res://assets/monsters/eclipse_herald.png",
+    "vestige_reward": 1,
+    "token_reward": 1,
+    "monster_id": "monster_eclipse_herald"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "id": "enemy_deck_ossuary_stalker",
+  "name": "Traque de l'Ossuaire",
+  "side": "enemy",
+  "modifiable": false,
+  "card_ids": [
+    "enemy_bone_slash",
+    "enemy_bone_slash",
+    "enemy_bone_slash",
+    "enemy_bone_crush",
+    "enemy_bone_crush",
+    "enemy_crypt_hex",
+    "enemy_crypt_hex",
+    "enemy_crypt_hex",
+    "enemy_bone_bulwark",
+    "enemy_ossuary_idol",
+    "enemy_bone_slash",
+    "enemy_bone_slash",
+    "enemy_bone_slash",
+    "enemy_bone_crush",
+    "enemy_bone_crush",
+    "enemy_crypt_hex",
+    "enemy_crypt_hex",
+    "enemy_crypt_hex",
+    "enemy_bone_bulwark",
+    "enemy_ossuary_idol"
+  ]
+}

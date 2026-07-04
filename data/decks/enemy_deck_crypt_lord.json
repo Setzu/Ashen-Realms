@@ -1,0 +1,28 @@
+{
+  "id": "enemy_deck_crypt_lord",
+  "name": "Pandémie du Seigneur de la Crypte",
+  "side": "enemy",
+  "modifiable": false,
+  "card_ids": [
+    "enemy_plague_touch",
+    "enemy_plague_touch",
+    "enemy_plague_touch",
+    "enemy_plague_touch",
+    "enemy_blood_curse",
+    "enemy_blood_curse",
+    "enemy_blood_curse",
+    "enemy_blood_curse",
+    "enemy_frosted_doom",
+    "enemy_frosted_doom",
+    "enemy_frosted_doom",
+    "enemy_withering_hex",
+    "enemy_withering_hex",
+    "enemy_withering_hex",
+    "enemy_crypt_hex",
+    "enemy_crypt_hex",
+    "enemy_crypt_hex",
+    "enemy_affliction_burst",
+    "enemy_affliction_burst",
+    "enemy_affliction_burst"
+  ]
+}

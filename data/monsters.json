@@ -1,0 +1,1023 @@
+[
+  {
+	"id": "monster_tutorial_effigy",
+	"nom": "Effigie Vacillante",
+	"illustration": "res://assets/monsters/cards/squelette_serviteur.png",
+	"rarity": "common",
+	"description": "Une forme de cendre invoquee pour enseigner les premiers gestes",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "prototype",
+	"tags": ["starter", "tutorial"],
+	"type": "Monstre",
+	"pv": 28,
+	"attaque": 2,
+	"armure": 0,
+	"initiative": 0,
+	"passif": "Aucun",
+	"base_resources": 1,
+	"hand_size": 5,
+	"patterns": [
+	  {"type": "attaque", "valeur": 3},
+	  {"type": "attaque", "valeur": 4},
+	  {"type": "defense", "valeur": 2}
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_ash_thrall",
+	"role_id": "berserker"
+  },
+  {
+	"id": "monster_ash_thrall",
+	"nom": "Squelette Serviteur",
+	"illustration": "res://assets/monsters/cards/squelette_serviteur.png",
+	"rarity": "common",
+	"description": "Un serviteur squelettique relevé dans les ruines de la cathédrale",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "mort-vivant"
+	],
+	"type": "Monstre",
+	"pv": 22,
+	"attaque": 2,
+	"armure": 0,
+	"initiative": 1,
+	"passif": "Aucun",
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 5
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 7
+	  },
+	  {
+		"type": "defense",
+		"valeur": 4
+	  }
+	],
+	"bonus_donjon": [
+	  {
+		"type": "recompense",
+		"valeur": 10,
+		"texte": "+10% Vestiges"
+	  }
+	],
+	"malus_donjon": [
+	  {
+		"type": "ajout_rencontre",
+		"quantite": 1,
+		"monster_id": "monster_ash_thrall"
+	  }
+	],
+	"deck_id": "enemy_deck_ash_thrall",
+	"role_id": "berserker"
+  },
+  {
+	"id": "monster_bone_guard",
+	"nom": "Garde d'Os",
+	"illustration": "res://assets/monsters/cards/garde_d_os.png",
+	"rarity": "common",
+	"description": "Un rempart fragile mais tenace",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "squelette"
+	],
+	"type": "Monstre",
+	"pv": 28,
+	"attaque": 3,
+	"armure": 2,
+	"initiative": 2,
+	"passif": "Aucun",
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 4
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 6
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 8
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_bone_guard",
+	"role_id": "guardian"
+  },
+  {
+	"id": "monster_crypt_lord",
+	"nom": "Seigneur de la Crypte",
+	"illustration": "res://assets/monsters/cards/seigneur_de_la_crypte.png",
+	"rarity": "rare",
+	"description": "Boss du premier donjon",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+	  "boss",
+      "corrupteur"
+	],
+	"type": "Monstre",
+	"pv": 55,
+	"attaque": 5,
+	"armure": 3,
+	"initiative": 3,
+	"passif": "Chaque attaque qui inflige des blessures a 50 % de chances d'appliquer aléatoirement Brûlure 1, Poison 1 ou Saignement 1",
+	"base_resources": 2,
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 4,
+		"statut": "Fragilite",
+		"valeur_statut": 1
+	  },
+	  {
+		"type": "buff",
+		"statut": "Garde",
+		"valeur": 5
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 4,
+		"statut": "Fragilite",
+		"valeur_statut": 1
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_crypt_lord",
+	"role_id": "corrupteur"
+  },
+  {
+	"id": "monster_ossuary_stalker",
+	"nom": "Rodeur de l'Ossuaire",
+	"illustration": "res://assets/monsters/rodeur_ossuaire.png",
+	"rarity": "uncommon",
+	"description": "Un chasseur d'os qui frappe depuis les allees les plus sombres de la crypte",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "crypte_des_os",
+	"tags": [
+	  "crypte",
+      "mort-vivant"
+	],
+	"type": "Monstre",
+	"pv": 30,
+	"attaque": 6,
+	"armure": 1,
+	"initiative": 4,
+	"passif": "Ses malefices rendent ses assauts suivants plus dangereux",
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 6
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 7,
+		"statut": "Fragilite",
+		"valeur_statut": 1
+	  },
+	  {
+		"type": "defense",
+		"valeur": 4
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_ossuary_stalker",
+	"role_id": "assassin"
+  },
+  {
+	"id": "monster_marrowshell_sentinel",
+	"nom": "Sentinelle Moellepierre",
+	"illustration": "res://assets/monsters/sentinelle_moellepierre.png",
+	"rarity": "uncommon",
+	"description": "Une masse d'os et de fer qui transforme chaque corridor en forteresse",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "crypte_des_os",
+	"tags": [
+	  "crypte",
+      "squelette"
+	],
+	"type": "Monstre",
+	"pv": 38,
+	"attaque": 6,
+	"armure": 3,
+	"initiative": 2,
+	"passif": "Sa garde et ses sutures prolongent le combat",
+	"patterns": [
+	  {
+		"type": "defense",
+		"valeur": 5
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 7
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 8
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_marrowshell_sentinel",
+	"role_id": "guardian"
+  },
+  {
+	"id": "monster_morvane_bone_bishop",
+	"nom": "Morvane, Eveque des Os",
+	"illustration": "res://assets/monsters/morvane_eveque_des_os.png",
+	"rarity": "rare",
+	"description": "Le prelat de la crypte assemble ses fideles dans un silence funeraire",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "crypte_des_os",
+	"tags": [
+	  "crypte",
+	  "boss",
+      "necromancien"
+	],
+	"type": "Monstre",
+	"pv": 66,
+	"attaque": 7,
+	"armure": 4,
+	"initiative": 3,
+	"passif": "Draine les forces vitales de ses victimes pour prolonger le combat",
+	"base_resources": 2,
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 7,
+		"statut": "Fragilite",
+		"valeur_statut": 1
+	  },
+	  {
+		"type": "defense",
+		"valeur": 6
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 9
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_morvane",
+	"role_id": "necromancien"
+  },
+  {
+	"id": "monster_ashen_wanderer",
+	"nom": "Errant Cendrée",
+	"illustration": "res://assets/monsters/errant_cendree.jpg",
+	"rarity": "uncommon",
+	"description": "Un voyageur consume dont chaque pas souleve une poussiere ardente",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "plaine_des_cendres",
+	"tags": [
+	  "cendres",
+      "mort-vivant"
+	],
+	"type": "Monstre",
+	"pv": 30,
+	"attaque": 6,
+	"armure": 1,
+	"initiative": 3,
+	"passif": "Ses coups peuvent affaiblir durablement l'attaque adverse",
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 6
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 7,
+		"statut": "Brulure",
+		"valeur_statut": 1
+	  },
+	  {
+		"type": "defense",
+		"valeur": 4
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_ashen_wanderer",
+	"role_id": "assassin"
+  },
+  {
+	"id": "monster_ember_scavenger",
+	"nom": "Charognard des Braises",
+	"illustration": "res://assets/monsters/charognard_des_braises.jpg",
+	"rarity": "uncommon",
+	"description": "Il dechire les carcasses calcinees pour nourrir le feu sous sa peau",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "plaine_des_cendres",
+	"tags": [
+	  "cendres",
+      "bete"
+	],
+	"type": "Monstre",
+	"pv": 38,
+	"attaque": 7,
+	"armure": 2,
+	"initiative": 4,
+	"passif": "Ses morsures repandent des brulures qui se superposent",
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 7,
+		"statut": "Brulure",
+		"valeur_statut": 2
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 9
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 6,
+		"statut": "Brulure",
+		"valeur_statut": 1
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_ember_scavenger",
+	"role_id": "berserker"
+  },
+  {
+	"id": "monster_ignar_ember_guardian",
+	"nom": "Ignar, Gardien des Braises",
+	"illustration": "res://assets/monsters/ignar_gardien_des_braises.jpg",
+	"rarity": "rare",
+	"description": "Le dernier gardien veille sur un brasier qui refuse de mourir",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "plaine_des_cendres",
+	"tags": [
+	  "cendres",
+      "boss"
+	],
+	"type": "Monstre",
+	"pv": 68,
+	"attaque": 8,
+	"armure": 4,
+	"initiative": 3,
+	"passif": "Ses frappes marquent leur cible de brulures independantes",
+	"base_resources": 2,
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 8,
+		"statut": "Brulure",
+		"valeur_statut": 2
+	  },
+	  {
+		"type": "defense",
+		"valeur": 6
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 10,
+		"statut": "Brulure",
+		"valeur_statut": 1
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_ignar",
+	"role_id": "guardian"
+  },
+  {
+	"id": "monster_eclipse_herald",
+	"nom": "Le Heraut de l'Eclipse",
+	"illustration": "res://assets/monsters/eclipse_herald.png",
+	"rarity": "legendary",
+	"description": "Un executeur celeste qui ouvre un ciel sans lumiere au coeur des donjons",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "evenements_donjon",
+	"tags": [
+	  "boss",
+	  "evenement",
+	  "eclipse",
+      "cosmique"
+	],
+	"type": "Monstre",
+	"pv": 80,
+	"attaque": 11,
+	"armure": 6,
+	"initiative": 6,
+	"passif": "Sa puissance augmente avec le palier du donjon",
+	"base_resources": 2,
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 11
+	  },
+	  {
+		"type": "buff",
+		"statut": "Garde",
+		"valeur": 8
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 17
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_aurel",
+	"role_id": "equilibre"
+  },
+  {
+	"id": "monster_charred_scribe",
+	"nom": "Scribe Calcine",
+	"illustration": "res://assets/monsters/charred_scribe.png",
+	"rarity": "rare",
+	"description": "Un archiviste mort dont la plume inscrit des maledictions dans la suie",
+	"extension": "archives_de_la_suie",
+	"tags": [
+	  "archives",
+	  "mort-vivant",
+      "cendres"
+	],
+	"type": "Monstre",
+	"pv": 38,
+	"attaque": 7,
+	"armure": 2,
+	"initiative": 5,
+	"passif": "Ses ecritures fragilisent les intrus",
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 7
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 8,
+		"statut": "Fragilite",
+		"valeur_statut": 1
+	  },
+	  {
+		"type": "defense",
+		"valeur": 4
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_ashen_wanderer",
+	"role_id": "assassin"
+  },
+  {
+	"id": "monster_blind_librarian",
+	"nom": "Bibliothecaire Aveugle",
+	"illustration": "res://assets/monsters/blind_librarian.png",
+	"rarity": "rare",
+	"description": "Un gardien immense qui protege les ouvrages interdits de ses quatre bras",
+	"extension": "archives_de_la_suie",
+	"tags": [
+	  "archives",
+      "gardien"
+	],
+	"type": "Monstre",
+	"pv": 48,
+	"attaque": 7,
+	"armure": 5,
+	"initiative": 2,
+	"passif": "Sa garde transforme chaque rayon en forteresse",
+	"patterns": [
+	  {
+		"type": "defense",
+		"valeur": 7
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 9
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 10
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_marrowshell_sentinel",
+	"role_id": "guardian"
+  },
+  {
+	"id": "monster_veyra_last_name_archivist",
+	"nom": "Veyra, Archiviste du Dernier Nom",
+	"illustration": "res://assets/monsters/veyra_last_name_archivist.png",
+	"rarity": "legendary",
+	"description": "La maitresse des archives efface jusqu'au souvenir de ceux qui la defient",
+	"extension": "archives_de_la_suie",
+	"tags": [
+	  "archives",
+	  "boss",
+      "mage"
+	],
+	"type": "Monstre",
+	"pv": 74,
+	"attaque": 9,
+	"armure": 5,
+	"initiative": 5,
+	"passif": "Manipule la pioche et les maledictions avant de porter son jugement",
+	"base_resources": 2,
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 10,
+		"statut": "Fragilite",
+		"valeur_statut": 1
+	  },
+	  {
+		"type": "defense",
+		"valeur": 7
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 13
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_aurel",
+	"role_id": "mage"
+  },
+  {
+	"id": "monster_slag_diver",
+	"nom": "Scaphandrier de Scories",
+	"illustration": "res://assets/monsters/slag_diver.png",
+	"rarity": "rare",
+	"description": "Un forgeron noye enferme dans un scaphandre dont le foyer brule encore",
+	"extension": "forges_noyees",
+	"tags": [
+	  "forge",
+	  "construct",
+      "noye"
+	],
+	"type": "Monstre",
+	"pv": 50,
+	"attaque": 8,
+	"armure": 5,
+	"initiative": 2,
+	"passif": "Son blindage rouille mais ne cede jamais sans fracas",
+	"patterns": [
+	  {
+		"type": "defense",
+		"valeur": 6
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 10
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 12
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_bone_guard",
+	"role_id": "guardian"
+  },
+  {
+	"id": "monster_molten_eel",
+	"nom": "Anguille de Fonte",
+	"illustration": "res://assets/monsters/molten_eel.png",
+	"rarity": "rare",
+	"description": "Un serpent de metal liquide qui chasse dans les canaux de refroidissement",
+	"extension": "forges_noyees",
+	"tags": [
+	  "forge",
+	  "bete",
+      "feu"
+	],
+	"type": "Monstre",
+	"pv": 42,
+	"attaque": 9,
+	"armure": 2,
+	"initiative": 6,
+	"passif": "Ses morsures laissent des scories ardentes",
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 9,
+		"statut": "Brulure",
+		"valeur_statut": 2
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 11
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 8,
+		"statut": "Brulure",
+		"valeur_statut": 1
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_ember_scavenger",
+	"role_id": "berserker"
+  },
+  {
+	"id": "monster_ormok_sunken_hammer",
+	"nom": "Ormok, le Marteau Englouti",
+	"illustration": "res://assets/monsters/ormok_sunken_hammer.png",
+	"rarity": "legendary",
+	"description": "Le dernier roi-forgeron attend que les eaux rendent son royaume",
+	"extension": "forges_noyees",
+	"tags": [
+	  "forge",
+	  "boss",
+      "construct"
+	],
+	"type": "Monstre",
+	"pv": 82,
+	"attaque": 10,
+	"armure": 7,
+	"initiative": 2,
+	"passif": "Alterne remparts de metal et coups de marteau devastateurs",
+	"base_resources": 2,
+	"patterns": [
+	  {
+		"type": "defense",
+		"valeur": 9
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 12
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 15
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_ignar",
+	"role_id": "guardian"
+  },
+  {
+	"id": "monster_ash_gardener",
+	"nom": "Jardinier de Cendre",
+	"illustration": "res://assets/monsters/ash_gardener.png",
+	"rarity": "rare",
+	"description": "Un serviteur d'ecorce qui taille les vivants comme de mauvaises branches",
+	"extension": "jardins_du_roi_pale",
+	"tags": [
+	  "jardin",
+	  "vegetal",
+      "gardien"
+	],
+	"type": "Monstre",
+	"pv": 52,
+	"attaque": 9,
+	"armure": 5,
+	"initiative": 3,
+	"passif": "Ses tailles referment lentement ses propres blessures",
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 10
+	  },
+	  {
+		"type": "defense",
+		"valeur": 7
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 12
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_glass_penitent",
+	"role_id": "clerc"
+  },
+  {
+	"id": "monster_white_thorn_stag",
+	"nom": "Cerf aux Ronces Blanches",
+	"illustration": "res://assets/monsters/white_thorn_stag.png",
+	"rarity": "rare",
+	"description": "Une bete royale aux bois assez tranchants pour ouvrir la pierre",
+	"extension": "jardins_du_roi_pale",
+	"tags": [
+	  "jardin",
+	  "bete",
+      "ronces"
+	],
+	"type": "Monstre",
+	"pv": 48,
+	"attaque": 11,
+	"armure": 3,
+	"initiative": 6,
+	"passif": "Charge les intrus avant de disparaitre dans les haies",
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 11
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 13,
+		"statut": "Fragilite",
+		"valeur_statut": 1
+	  },
+	  {
+		"type": "defense",
+		"valeur": 5
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_ossuary_stalker",
+	"role_id": "assassin"
+  },
+  {
+	"id": "monster_widow_of_the_vines",
+	"nom": "Veuve des Treilles",
+	"illustration": "res://assets/monsters/widow_of_the_vines.png",
+	"rarity": "rare",
+	"description": "Une araignee de sarments et de porcelaine qui garde dans son abdomen la derniere lueur du jardin",
+	"extension": "jardins_du_roi_pale",
+	"tags": [
+	  "jardin",
+	  "vegetal",
+	  "ronces"
+	],
+	"type": "Monstre",
+	"pv": 54,
+	"attaque": 10,
+	"armure": 4,
+	"initiative": 5,
+	"passif": "Ses treilles alternent assauts rapides et coups de glas",
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 10
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 12,
+		"statut": "Fragilite",
+		"valeur_statut": 1
+	  },
+	  {
+		"type": "defense",
+		"valeur": 6
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_bell_bearer",
+	"role_id": "berserker"
+  },
+  {
+	"id": "monster_funeral_bloom",
+	"nom": "Floraison Funeraire",
+	"illustration": "res://assets/monsters/funeral_bloom.png",
+	"rarity": "rare",
+	"description": "Un bouton d'ivoire colossal dont les racines noient le jardin sous une mare d'ombre",
+	"extension": "jardins_du_roi_pale",
+	"tags": [
+	  "jardin",
+	  "vegetal",
+	  "gardien"
+	],
+	"type": "Monstre",
+	"pv": 58,
+	"attaque": 9,
+	"armure": 6,
+	"initiative": 2,
+	"passif": "Ses petales se referment en rempart avant que ses racines ne frappent",
+	"patterns": [
+	  {
+		"type": "defense",
+		"valeur": 8
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 11
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 13
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_marrowshell_sentinel",
+	"role_id": "guardian"
+  },
+  {
+	"id": "monster_elyndra_root_queen",
+	"nom": "Elyndra, la Reine-Racine",
+	"illustration": "res://assets/monsters/elyndra_root_queen.png",
+	"rarity": "legendary",
+	"description": "La souveraine du jardin etend ses racines jusque dans le coeur des intrus",
+	"extension": "jardins_du_roi_pale",
+	"tags": [
+	  "jardin",
+	  "boss",
+      "necromancien"
+	],
+	"type": "Monstre",
+	"pv": 88,
+	"attaque": 11,
+	"armure": 7,
+	"initiative": 4,
+	"passif": "Draine la vie pour nourrir son trone de racines",
+	"base_resources": 2,
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 11,
+		"statut": "Fragilite",
+		"valeur_statut": 1
+	  },
+	  {
+		"type": "defense",
+		"valeur": 9
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 15
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_morvane",
+	"role_id": "necromancien"
+  },
+  {
+	"id": "monster_voiceless_choir",
+	"nom": "Choeur Sans Voix",
+	"illustration": "res://assets/monsters/choeur_sans_voix.jpg",
+	"rarity": "legendary",
+	"description": "Le dernier office de la chapelle, chante par des silhouettes que le silence a soudees",
+	"extension": "chapelle_dechue",
+	"tags": [
+	  "chapelle",
+	  "boss",
+      "spectre"
+	],
+	"type": "Monstre",
+	"pv": 72,
+	"attaque": 9,
+	"armure": 4,
+	"initiative": 5,
+	"passif": "Son hymne alterne entailles, fragilite et refrains defensifs",
+	"base_resources": 2,
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 9
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 12,
+		"statut": "Fragilite",
+		"valeur_statut": 1
+	  },
+	  {
+		"type": "defense",
+		"valeur": 7
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_voiceless_choir",
+	"role_id": "assassin"
+  },
+  {
+	"id": "monster_glass_penitent",
+	"nom": "Penitent de Verre",
+	"illustration": "res://assets/monsters/penitent_de_verre.jpg",
+	"rarity": "rare",
+	"description": "Chaque pas fissure davantage son armure translucide",
+	"extension": "chapelle_dechue",
+	"tags": [
+	  "chapelle",
+	  "verre",
+      "clerc"
+	],
+	"type": "Monstre",
+	"pv": 44,
+	"attaque": 8,
+	"armure": 4,
+	"initiative": 3,
+	"passif": "Ses prières referment ses plaies sans interrompre ses châtiments",
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 8
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 10
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 7
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_glass_penitent",
+	"role_id": "clerc"
+  },
+  {
+	"id": "monster_cracked_bell_bearer",
+	"nom": "Porte-Cloches Fele",
+	"illustration": "res://assets/monsters/porte_cloches_fele.jpg",
+	"rarity": "rare",
+	"description": "Il fait vibrer une cloche dont chaque note fend la pierre",
+	"extension": "chapelle_dechue",
+	"tags": [
+	  "chapelle",
+      "cloche"
+	],
+	"type": "Monstre",
+	"pv": 48,
+	"attaque": 9,
+	"armure": 3,
+	"initiative": 2,
+	"passif": "Ses coups lents sont particulierement lourds",
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 9
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 12
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 8
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_bell_bearer",
+	"role_id": "berserker"
+  },
+  {
+	"id": "monster_aurel_voiceless_knell",
+	"nom": "Aurel, le Glas Sans Voix",
+	"illustration": "res://assets/monsters/aurel_le_glas_sans_voix.jpg",
+	"rarity": "legendary",
+	"description": "Le dernier glas de la cathedrale a pris forme",
+	"extension": "cathedrale_muette",
+	"tags": [
+	  "cathedrale",
+      "boss"
+	],
+	"type": "Monstre",
+	"pv": 72,
+	"attaque": 10,
+	"armure": 6,
+	"initiative": 4,
+	"passif": "Le silence qui l'entoure annonce des frappes devastatrices",
+	"base_resources": 2,
+	"patterns": [
+	  {
+		"type": "attaque",
+		"valeur": 10
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 14
+	  },
+	  {
+		"type": "attaque",
+		"valeur": 11
+	  }
+	],
+	"bonus_donjon": [],
+	"malus_donjon": [],
+	"deck_id": "enemy_deck_aurel",
+	"role_id": "mage"
+  }
+]

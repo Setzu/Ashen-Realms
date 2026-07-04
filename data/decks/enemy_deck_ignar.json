@@ -1,0 +1,28 @@
+{
+  "id": "enemy_deck_ignar",
+  "name": "Brasier d'Ignar",
+  "side": "enemy",
+  "modifiable": false,
+  "card_ids": [
+    "enemy_ash_swipe",
+    "enemy_ember_hook",
+    "enemy_cinder_crush",
+    "enemy_cinder_crush",
+    "enemy_ash_guard",
+    "enemy_ash_guard",
+    "enemy_smoldering_bite",
+    "enemy_smoldering_bite",
+    "enemy_ash_feast",
+    "enemy_ember_idol",
+    "enemy_ash_swipe",
+    "enemy_ember_hook",
+    "enemy_cinder_crush",
+    "enemy_cinder_crush",
+    "enemy_ash_guard",
+    "enemy_ash_guard",
+    "enemy_smoldering_bite",
+    "enemy_smoldering_bite",
+    "enemy_ash_feast",
+    "enemy_ember_idol"
+  ]
+}

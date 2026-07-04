@@ -1,0 +1,28 @@
+{
+  "id": "enemy_deck_bone_guard",
+  "name": "Veille du Garde d'Os",
+  "side": "enemy",
+  "modifiable": false,
+  "card_ids": [
+    "enemy_bone_slash",
+    "enemy_bone_slash",
+    "enemy_bone_crush",
+    "enemy_bone_crush",
+    "enemy_bone_bulwark",
+    "enemy_bone_bulwark",
+    "enemy_bone_bulwark",
+    "enemy_grave_mend",
+    "enemy_crypt_hex",
+    "enemy_ossuary_idol",
+    "enemy_bone_slash",
+    "enemy_bone_slash",
+    "enemy_bone_crush",
+    "enemy_bone_crush",
+    "enemy_bone_bulwark",
+    "enemy_bone_bulwark",
+    "enemy_bone_bulwark",
+    "enemy_grave_mend",
+    "enemy_crypt_hex",
+    "enemy_ossuary_idol"
+  ]
+}

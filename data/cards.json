@@ -1,0 +1,6657 @@
+[
+  {
+	"id": "hero_warden",
+	"nom": "Le Veilleur des Cendres",
+	"illustration": "res://assets/cards/heroes/common/veilleur_des_cendres.png",
+	"rarity": "common",
+	"description": "Au début de chaque combat, octroie Garde 3",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "base",
+	"tags": [
+	  "starter",
+      "defense"
+	],
+	"type": "Heros",
+	"pv": 48,
+	"attaque": 3,
+	"armure": 3,
+	"initiative": 4,
+	"passif": "Au début de chaque combat, octroie Garde 3",
+	"passive_id": "combat_guard",
+	"side": "player",
+	"selectable_hero": true
+  },
+  {
+	"id": "hero_crimson_queen",
+	"nom": "La Reine pourpre",
+	"illustration": "res://assets/cards/heroes/common/la_reine_pourpre.png",
+	"rarity": "common",
+	"description": "Chaque effet qui inflige des blessures applique Saignement 1",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "base",
+	"tags": [
+	  "starter",
+      "saignement"
+	],
+	"type": "Heros",
+	"pv": 45,
+	"attaque": 4,
+	"armure": 2,
+	"initiative": 4,
+	"passif": "Chaque effet qui inflige des blessures applique Saignement 1",
+	"passive_id": "wounding_bleed",
+	"side": "player",
+	"selectable_hero": true
+  },
+  {
+	"id": "hero_ymir_frost_queen",
+	"nom": "Ymir la Reine du Givre",
+	"illustration": "res://assets/cards/heroes/common/ymir_la_reine_du_givre.png",
+	"rarity": "common",
+	"description": "À la fin du tour, si une armure est équipée, octroie Garde 2",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "base",
+	"tags": [
+	  "starter",
+	  "garde",
+      "armure"
+	],
+	"type": "Heros",
+	"pv": 55,
+	"attaque": 1,
+	"armure": 2,
+	"initiative": 3,
+	"passif": "À la fin du tour, si une armure est équipée, octroie Garde 2",
+	"passive_id": "armored_guard",
+	"side": "player",
+	"selectable_hero": true
+  },
+  {
+	"id": "hero_kaelen_renegade",
+	"nom": "Kaelen, Pyromancien renégat",
+	"illustration": "res://assets/cards/heroes/common/kaelen_pyromancien_renegat.png",
+	"rarity": "common",
+	"description": "Toutes les blessures infligées sont augmentées de 1",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "base",
+	"tags": [
+	  "starter",
+      "attaque"
+	],
+	"type": "Heros",
+	"pv": 42,
+	"attaque": 3,
+	"armure": 0,
+	"initiative": 5,
+	"passif": "Toutes les blessures infligées sont augmentées de 1",
+	"passive_id": "damage_mastery",
+	"bonus_degats": 1,
+	"side": "player",
+	"selectable_hero": true
+  },
+  {
+	"id": "hero_sister_elyse",
+	"nom": "Sœur Elyse, Lueur de l'Aube",
+	"illustration": "res://assets/cards/heroes/common/soeur_elyse_lueur_de_l_aube.png",
+	"rarity": "common",
+	"description": "Chaque soin effectif octroie également Égide 1",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "base",
+	"tags": [
+	  "starter",
+	  "soin",
+      "egide"
+	],
+	"type": "Heros",
+	"pv": 45,
+	"attaque": 2,
+	"armure": 1,
+	"initiative": 4,
+	"passif": "Chaque soin effectif octroie également Égide 1",
+	"passive_id": "healing_aegis",
+	"side": "player",
+	"selectable_hero": true
+  },
+  {
+	"id": "hero_silas_whisper_blade",
+	"nom": "Silas, Lame des Murmures",
+	"illustration": "res://assets/cards/heroes/common/silas_lame_des_murmures.png",
+	"rarity": "common",
+	"description": "Chaque attaque automatique qui inflige des blessures applique Fragilité 1",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "base",
+	"tags": [
+	  "starter",
+      "fragilite"
+	],
+	"type": "Heros",
+	"pv": 38,
+	"attaque": 4,
+	"armure": 0,
+	"initiative": 6,
+	"passif": "Chaque attaque automatique qui inflige des blessures applique Fragilité 1",
+	"passive_id": "automatic_fragility",
+	"side": "player",
+	"selectable_hero": true
+  },
+  {
+	"id": "hero_ignis_black_phoenix",
+	"nom": "Ignis, Phénix noir",
+	"illustration": "res://assets/cards/heroes/common/ignis_phenix_noir.png",
+	"rarity": "common",
+	"description": "Une fois par donjon, se réanime avec la moitié de ses PV si ses PV tombent à 0",
+	"cout": 0,
+	"valeur_de_ressource": 0,
+	"extension": "base",
+	"tags": [
+	  "starter",
+      "resurrection"
+	],
+	"type": "Heros",
+	"pv": 30,
+	"attaque": 3,
+	"armure": 0,
+	"initiative": 4,
+	"passif": "Une fois par donjon, se réanime avec la moitié de ses PV si ses PV tombent à 0",
+	"passive_id": "dungeon_rebirth",
+	"side": "player",
+	"selectable_hero": true
+  },
+  {
+	"id": "strike",
+	"nom": "Frappe",
+	"illustration": "res://assets/cards/spells/starter/frappe.png",
+	"rarity": "common",
+	"description": "Inflige 4 blessures",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "attaque"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "guard",
+	"nom": "Garde",
+	"illustration": "res://assets/cards/spells/starter/garde.png",
+	"rarity": "common",
+	"description": "Octroie Garde 4",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "defense"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "dague_noire",
+	"nom": "Dague Noire",
+	"illustration": "res://assets/cards/weapons/starter/dague_noire.png",
+	"rarity": "common",
+	"description": "+1 ATQ",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "arme"
+	],
+	"type": "Arme",
+	"bonus_attaque": 1,
+	"bonus_defense": 0,
+	"bonus_initiative": 0,
+	"bonus_pv": 0,
+	"passif": "",
+	"effet_special": [],
+	"side": "player"
+  },
+  {
+	"id": "proto_potion",
+	"nom": "Potion Pâle",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Soigne 5 PV",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 5
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "hex",
+	"nom": "Maléfice",
+	"illustration": "res://assets/cards/spells/starter/malefice.png",
+	"rarity": "common",
+	"description": "Applique Poison 2",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "poison"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "entaille_rituelle",
+	"nom": "Entaille Rituelle",
+	"illustration": "res://assets/cards/spells/starter/entaille_rituelle.png",
+	"rarity": "common",
+	"description": "Inflige 3 blessures, applique Saignement 1",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+	  "attaque",
+      "saignement"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 3
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "saignement",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "faille_cassante",
+	"nom": "Faille Cassante",
+	"illustration": "res://assets/cards/spells/starter/faille_cassante.png",
+	"rarity": "common",
+	"description": "Applique Fragilité 2",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "sceau_egide",
+	"nom": "Sceau d'Égide",
+	"illustration": "res://assets/cards/spells/starter/sceau_d_egide.png",
+	"rarity": "common",
+	"description": "Octroie Égide 1",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+	  "egide",
+      "protection"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "egide",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "purge_cendree",
+	"nom": "Purge Cendrée",
+	"illustration": "res://assets/cards/spells/starter/purge_cendree.png",
+	"rarity": "common",
+	"description": "Retire Poison, soigne 3 PV",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+	  "retrait_statut",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "poison",
+		"valeur": 0
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "rupture_defensive",
+	"nom": "Rupture Défensive",
+	"illustration": "res://assets/cards/spells/starter/rupture_defensive.png",
+	"rarity": "common",
+	"description": "Dissipe Garde",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "anti-defense"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "ennemi",
+		"statut": "garde",
+		"valeur": 0
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "talisman_fendu",
+	"nom": "Talisman Fendu",
+	"illustration": "res://assets/cards/talismans/starter/talisman_fendu.png",
+	"rarity": "common",
+	"description": "+1 ATQ",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "prototype",
+	"tags": [
+	  "starter",
+      "talisman"
+	],
+	"type": "Talisman",
+	"effets_persistants": [
+	  {
+		"type": "attaque",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "flamme_dansante",
+	"nom": "Flamme Dansante",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige 5 blessures",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 5
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "bouclier_de_givre",
+	"nom": "Bouclier de Givre",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Octroie Garde 5",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 5
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "touche_de_putrefaction",
+	"nom": "Touche de Putrefaction",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Applique Poison 3",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 3,
+		"duree": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "voile_d_ombre",
+	"nom": "Voile d'Ombre",
+	"illustration": "res://assets/cards/spells/starter/voile_d_ombre.png",
+	"rarity": "common",
+	"description": "Inflige 3 blessures, octroie Garde 3",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 3
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "eclat_stellaire",
+	"nom": "Éclat Stellaire",
+	"illustration": "res://assets/cards/spells/starter/eclat_stellaire.png",
+	"rarity": "common",
+	"description": "Inflige 4 blessures, soigne 2 PV",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 4
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "epines_vengeresses",
+	"nom": "Epines Vengeresses",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige 4 blessures, octroie Garde 2",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 4
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "cendres_brulantes",
+	"nom": "Cendres Brûlantes",
+	"illustration": "res://assets/cards/spells/starter/cendres_brulantes.png",
+	"rarity": "common",
+	"description": "Inflige 8 blessures",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 8
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "stalactites",
+	"nom": "Stalactites",
+	"illustration": "res://assets/cards/spells/starter/stalactites.png",
+	"rarity": "common",
+	"description": "Inflige 6 blessures, applique Gel",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [
+      "gel"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 6
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "gel"
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "nuage_toxique",
+	"nom": "Nuage Toxique",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Applique Poison 5",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 5,
+		"duree": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "murmures_sombres",
+	"nom": "Murmures Sombres",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige 12 blessures",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 12
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "benediction_matinale",
+	"nom": "Benediction Matinale",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Soigne 8 PV",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 8
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "racines_enchevetrees",
+	"nom": "Racines Enchevetrees",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Octroie Garde 7, inflige 2 blessures",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 7
+	  },
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "dague_de_braise",
+	"nom": "Dague de Braise",
+	"illustration": "",
+	"rarity": "common",
+	"description": "+1 Attaque",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Arme",
+	"bonus_attaque": 1,
+	"bonus_defense": 0,
+	"bonus_initiative": 0,
+	"bonus_pv": 0,
+	"passif": "",
+	"effet_special": [],
+	"side": "player"
+  },
+  {
+	"id": "cuirasse_de_givre",
+	"nom": "Cuirasse de Givre",
+	"illustration": "res://assets/cards/armor/starter/cuirasse_de_givre.png",
+	"rarity": "common",
+	"description": "+1 DEF",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Armure",
+	"bonus_attaque": 0,
+	"bonus_defense": 1,
+	"bonus_initiative": 0,
+	"bonus_pv": 0,
+	"passif": "",
+	"effet_special": [],
+	"side": "player"
+  },
+  {
+	"id": "fiole_fetide",
+	"nom": "Fiole Fetide",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige 6 blessures",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 6
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "potion_d_ombre",
+	"nom": "Potion d'Ombre",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Pioche 1 carte",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "potion_de_l_aube",
+	"nom": "Potion de l'Aube",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Soigne 10 PV",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 10
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "onguent_naturel",
+	"nom": "Onguent Naturel",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Octroie Garde 4, soigne 4 PV",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 4
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "pierre_de_foyer",
+	"nom": "Pierre de Foyer",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Au début de votre tour, gagne 1 Ressource",
+	"cout": 4,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Talisman",
+	"effets_persistants": [
+	  {
+		"type": "ressource",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "cristal_de_givre",
+	"nom": "Cristal de Givre",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Au début de votre tour, octroie Garde 2",
+	"cout": 3,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Talisman",
+	"effets_persistants": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "tempete_de_feu",
+	"nom": "Tempete de Feu",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Inflige 14 blessures",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 14
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "zero_absolu",
+	"nom": "Zero Absolu",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Octroie Garde 15",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 15
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "peste_noire",
+	"nom": "Peste Noire",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Applique Poison 7",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 7,
+		"duree": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "lame_de_l_assassin",
+	"nom": "Lame de l'Assassin",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "+2 ATQ",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Arme",
+	"bonus_attaque": 2,
+	"bonus_defense": 0,
+	"bonus_initiative": 0,
+	"bonus_pv": 0,
+	"passif": "",
+	"effet_special": [],
+	"side": "player"
+  },
+  {
+	"id": "manteau_de_l_aube",
+	"nom": "Manteau de l'Aube",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "+3 DEF",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Armure",
+	"bonus_attaque": 0,
+	"bonus_defense": 3,
+	"bonus_initiative": 0,
+	"bonus_pv": 0,
+	"passif": "",
+	"effet_special": [],
+	"side": "player"
+  },
+  {
+	"id": "courroux_de_la_nature",
+	"nom": "Courroux de la Nature",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Inflige 10 blessures, octroie Garde 6",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 10
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 6
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "bombe_cendree",
+	"nom": "Bombe Cendree",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Inflige 15 blessures",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 15
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "sceau_de_glace",
+	"nom": "Sceau de Glace",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Au début de votre tour, pioche 1 carte",
+	"cout": 4,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Talisman",
+	"effets_persistants": [
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "fleau_de_putrefaction",
+	"nom": "Fleau de Putrefaction",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Inflige 12 blessures, applique Poison 4",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 12
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 4,
+		"duree": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "rituel_d_ombre",
+	"nom": "Rituel d'Ombre",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Inflige 20 blessures",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 20
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "meteore",
+	"nom": "Meteore",
+	"illustration": "",
+	"rarity": "rare",
+	"description": "Inflige 24 blessures",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 24
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "avalanche",
+	"nom": "Avalanche",
+	"illustration": "",
+	"rarity": "rare",
+	"description": "Octroie Garde 24",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 24
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "toucher_de_la_mort",
+	"nom": "Toucher de la Mort",
+	"illustration": "",
+	"rarity": "rare",
+	"description": "Applique Poison 12",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 12,
+		"duree": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "linceul_eternel",
+	"nom": "Linceul Eternel",
+	"illustration": "",
+	"rarity": "rare",
+	"description": "+4 DEF, +1 ATQ",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "base",
+	"tags": [],
+	"type": "Armure",
+	"bonus_attaque": 1,
+	"bonus_defense": 4,
+	"bonus_initiative": 0,
+	"bonus_pv": 0,
+	"passif": "",
+	"effet_special": [],
+	"side": "player"
+  },
+  {
+	"id": "eclat_solaire",
+	"nom": "Eclat Solaire",
+	"illustration": "",
+	"rarity": "rare",
+	"description": "Inflige 15 blessures, soigne 10 PV",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 15
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 10
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "valkyrie_des_cimes_gelees",
+	"nom": "Valkyrie des Cimes Gelees",
+	"illustration": "res://assets/cards/legendary/valkyrie_des_cimes_gelees.jpg",
+	"rarity": "legendary",
+	"description": "Passif : Résolution glacée, les cartes qui appliquent Gel coûtent 1 Ressource de moins",
+	"lore": "Gardienne des hauts sommets, elle chevauche les tempetes de neige et juge ceux qui osent braver le froid eternel. Sa lance de glace veritable ne manque jamais sa cible, figeant le coeur de ses ennemis avant meme qu'ils ne la voient.",
+	"cout": 5,
+	"valeur_de_ressource": 4,
+	"extension": "base",
+	"tags": [
+      "gel"
+	],
+	"type": "Heros",
+	"pv": 45,
+	"attaque": 2,
+	"armure": 1,
+	"initiative": 6,
+	"passif": "Résolution Glacée",
+	"reduction_cout_tag": "gel",
+	"reduction_cout": 1,
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 25
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "gel",
+		"duree": 3
+	  }
+	],
+	"side": "player",
+	"selectable_hero": false
+  },
+  {
+	"id": "seigneur_des_ombres",
+	"nom": "Seigneur des Ombres",
+	"illustration": "",
+	"rarity": "legendary",
+	"description": "Au début de votre tour, gagne 1 Ressource, pioche 1 carte",
+	"lore": "Une entite ancienne nee du premier crepuscule. Il ne gouverne pas par la force, mais par les murmures qui s'insinuent dans l'esprit des rois. Ceux qui cherchent son pouvoir finissent inevitablement par devenir les pantins de ses sombres desseins.",
+	"cout": 6,
+	"valeur_de_ressource": 4,
+	"extension": "base",
+	"tags": [],
+	"type": "Talisman",
+	"effets_persistants": [
+	  {
+		"type": "ressource",
+		"cible": "heros",
+		"valeur": 1
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "malthus_seigneur_putrefaction",
+	"nom": "Malthus, Putrefaction",
+	"illustration": "",
+	"rarity": "legendary",
+	"description": "Passif : Brume toxique, chaque fois qu'il inflige des blessures, applique Poison 2",
+	"lore": "Malthus etait un guerisseur avant que la peste ne ravage son village. Dans son desespoir, il a embrasse la maladie elle-meme. Desormais, il ne guerit plus ; il propage le fleau, persuade que la veritable purete ne s'atteint qu'a travers la pourriture.",
+	"cout": 5,
+	"valeur_de_ressource": 4,
+	"extension": "base",
+	"tags": [],
+	"type": "Heros",
+	"pv": 50,
+	"attaque": 2,
+	"armure": 1,
+	"initiative": 3,
+	"side": "player",
+	"selectable_hero": false
+  },
+  {
+	"id": "etincelle_vive",
+	"nom": "Étincelle Vive",
+	"illustration": "res://assets/cards/spells/starter/etincelle_vive.png",
+	"rarity": "common",
+	"description": "Inflige 3 blessures, applique Brûlure 1",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [
+      "brulure"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 3
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "morsure_des_braises",
+	"nom": "Morsure des Braises",
+	"illustration": "res://assets/cards/spells/starter/morsure_des_braises.png",
+	"rarity": "common",
+	"description": "Inflige 5 blessures, applique Brûlure 2",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 5
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "coeur_incandescent",
+	"nom": "Coeur Incandescent",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Gagne 1 Ressource au début de chaque tour",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Talisman",
+	"effets_persistants": [
+	  {
+		"type": "ressource",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "lame_rougie",
+	"nom": "Lame Rougie",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "+2 ATQ",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Arme",
+	"bonus_attaque": 2,
+	"bonus_defense": 0,
+	"bonus_initiative": 0,
+	"bonus_pv": 0,
+	"passif": "",
+	"effet_special": [],
+	"side": "player"
+  },
+  {
+	"id": "eruption_cendree",
+	"nom": "Eruption Cendree",
+	"illustration": "",
+	"rarity": "rare",
+	"description": "Inflige 18 blessures, applique Brûlure 4",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 18
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "peau_de_glace",
+	"nom": "Peau de Glace",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Octroie Garde 8",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 8
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "eclat_cristallin",
+	"nom": "Eclat Cristallin",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige 5 blessures, octroie Garde 4",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 5
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "entrave_gelante",
+	"nom": "Entrave Gelante",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Inflige 6 blessures, applique Gel",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 6
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "gel",
+		"duree": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "armure_du_permafrost",
+	"nom": "Armure du Permafrost",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "+4 DEF",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Armure",
+	"bonus_attaque": 0,
+	"bonus_defense": 4,
+	"bonus_initiative": 0,
+	"bonus_pv": 0,
+	"passif": "",
+	"effet_special": [],
+	"side": "player"
+  },
+  {
+	"id": "mur_de_givre",
+	"nom": "Mur de Givre",
+	"illustration": "",
+	"rarity": "rare",
+	"description": "Octroie Garde 20, pioche 1 carte",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 20
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "spores_mordantes",
+	"nom": "Spores Mordantes",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Applique Poison 4",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "sang_corrompu",
+	"nom": "Sang Corrompu",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige 3 blessures, applique Poison 3",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 3
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "lames_septiques",
+	"nom": "Lames Septiques",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "+1 ATQ, +2 DEF",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Arme",
+	"bonus_attaque": 1,
+	"bonus_defense": 2,
+	"bonus_initiative": 0,
+	"bonus_pv": 0,
+	"passif": "",
+	"effet_special": [],
+	"side": "player"
+  },
+  {
+	"id": "miasme_epais",
+	"nom": "Miasme Epais",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Applique Poison 8, octroie Garde 4",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 8
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "couronne_de_vermine",
+	"nom": "Couronne de Vermine",
+	"illustration": "",
+	"rarity": "rare",
+	"description": "Applique Poison 2 au début de chaque tour",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "base",
+	"tags": [],
+	"type": "Talisman",
+	"effets_persistants": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "pas_dans_la_brume",
+	"nom": "Pas dans la Brume",
+	"illustration": "res://assets/cards/spells/starter/pas_dans_la_brume.png",
+	"rarity": "common",
+	"description": "Pioche 1 carte, Octroie Garde 3",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "croc_crepusculaire",
+	"nom": "Croc Crepusculaire",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige 7 blessures",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 7
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "rituel_du_vide",
+	"nom": "Rituel du Vide",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Gagne 2 Ressource, pioche 1 carte",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "ressource",
+		"cible": "heros",
+		"valeur": 2
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "manteau_sans_lune",
+	"nom": "Manteau sans Lune",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "+1 ATQ, +3 DEF",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Armure",
+	"bonus_attaque": 1,
+	"bonus_defense": 3,
+	"bonus_initiative": 0,
+	"bonus_pv": 0,
+	"passif": "",
+	"effet_special": [],
+	"side": "player"
+  },
+  {
+	"id": "execution_silencieuse",
+	"nom": "Execution Silencieuse",
+	"illustration": "",
+	"rarity": "rare",
+	"description": "Inflige 16 blessures, pioche 1 carte",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 16
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "lueur_reparatrice",
+	"nom": "Lueur Réparatrice",
+	"illustration": "res://assets/cards/spells/starter/lueur_reparatrice.png",
+	"rarity": "common",
+	"description": "Soigne 6 PV",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 6
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "lance_solaire",
+	"nom": "Lance Solaire",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige 5 blessures, soigne 3 PV",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 5
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "bouclier_radiant",
+	"nom": "Bouclier Radiant",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Octroie Garde 10, soigne 4 PV",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 10
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "encens_des_etoiles",
+	"nom": "Encens des Etoiles",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Soigne 2 PV au début de chaque tour",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Talisman",
+	"effets_persistants": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "jugement_celeste_rare",
+	"nom": "Jugement Celeste",
+	"illustration": "",
+	"rarity": "rare",
+	"description": "Inflige 14 blessures, soigne 12 PV",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 14
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 12
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "seve_vive",
+	"nom": "Seve Vive",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Soigne 4 PV, octroie Garde 4",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 4
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "ronces_affamees",
+	"nom": "Ronces Affamees",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige 4 blessures, octroie Garde 5",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 4
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 5
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "graines_du_renouveau",
+	"nom": "Graines du Renouveau",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Pioche 1 carte",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "ecorce_ancienne",
+	"nom": "Ecorce Ancienne",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "+3 DEF, +5 PV",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "base",
+	"tags": [],
+	"type": "Armure",
+	"bonus_attaque": 0,
+	"bonus_defense": 3,
+	"bonus_initiative": 0,
+	"bonus_pv": 5,
+	"passif": "",
+	"effet_special": [],
+	"side": "player"
+  },
+  {
+	"id": "colere_sylvestre",
+	"nom": "Colere Sylvestre",
+	"illustration": "",
+	"rarity": "rare",
+	"description": "Inflige 12 blessures, octroie Garde 12",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "base",
+	"tags": [],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 12
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 12
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "echantillon_sillage_du_phoenix",
+	"nom": "Sillage du Phenix",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Inflige 6 blessures, applique Brûlure 2",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "echantillon_mecaniques",
+	"tags": [
+	  "echantillon",
+      "brulure"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 6
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "echantillon_prison_cristalline",
+	"nom": "Prison Cristalline",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Inflige 4 blessures, applique Gel",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "echantillon_mecaniques",
+	"tags": [
+	  "echantillon",
+      "gel"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 4
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "gel"
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "echantillon_sceau_d_egide",
+	"nom": "Sceau d'Egide",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Octroie Égide 1, soigne 3 PV",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "echantillon_mecaniques",
+	"tags": [
+	  "echantillon",
+	  "egide",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "Egide",
+		"valeur": 1
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "echantillon_entaille_sans_echo",
+	"nom": "Entaille sans Echo",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Inflige 5 blessures, applique Saignement 2",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "echantillon_mecaniques",
+	"tags": [
+	  "echantillon",
+      "saignement"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 5
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "saignement",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "echantillon_spores_carnivores",
+	"nom": "Spores Carnivores",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Applique Poison 3, applique Fragilité 1",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "echantillon_mecaniques",
+	"tags": [
+	  "echantillon",
+	  "poison",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 3
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "malakor_incarnation_du_neant",
+	"nom": "Malakor, Incarnation du Neant",
+	"illustration": "res://assets/cards/primordial/malakor_incarnation_du_neant.png",
+	"rarity": "primordial",
+	"description": "Passif : Saccage primordial, augmente de 2 toutes les blessures infligées",
+	"lore": "Premier avatar du brasier originel, Malakor ne conquiert pas les royaumes : il les consume jusqu'a ce qu'il n'en reste que le souvenir.",
+	"cout": 5,
+	"valeur_de_ressource": 5,
+	"extension": "base",
+	"tags": [],
+	"type": "Heros",
+	"pv": 30,
+	"attaque": 10,
+	"armure": 12,
+	"initiative": 5,
+	"passif": "Saccage Primordial",
+	"bonus_degats": 2,
+	"side": "player",
+	"selectable_hero": false
+  },
+  {
+	"id": "ymir_reine_du_givre",
+	"nom": "Ymir, Reine du Givre",
+	"illustration": "res://assets/cards/primordial/ymir_reine_du_givre.jpg",
+	"rarity": "primordial",
+	"description": "Passif : Stase primordiale, les cartes qui appliquent Gel coûtent 1 Ressource de moins",
+	"lore": "Nee au coeur du premier hiver, Ymir regne sur un royaume immobile ou meme le temps se fige sous son regard.",
+	"cout": 4,
+	"valeur_de_ressource": 5,
+	"extension": "base",
+	"tags": [],
+	"type": "Heros",
+	"pv": 33,
+	"attaque": 12,
+	"armure": 10,
+	"initiative": 4,
+	"passif": "Stase Primordiale",
+	"reduction_cout_tag": "gel",
+	"reduction_cout": 1,
+	"side": "player",
+	"selectable_hero": false
+  },
+  {
+	"id": "aneantissement",
+	"nom": "Anéantissement",
+	"illustration": "res://assets/cards/spells/common/aneantissement.png",
+	"rarity": "common",
+	"description": "Dissipe Garde, inflige 22 blessures",
+	"cout": 5,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+	  "degats",
+      "dissipation"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "ennemi",
+		"statut": "garde",
+		"valeur": 0
+	  },
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 22
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "fournaise_infernale",
+	"nom": "Fournaise infernale",
+	"illustration": "res://assets/cards/spells/common/fournaise_infernale.png",
+	"rarity": "common",
+	"description": "Inflige 14 blessures, applique Fragilité 1",
+	"cout": 3,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+	  "degats",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 14
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "sangsue_spirituelle",
+	"nom": "Sangsue spirituelle",
+	"illustration": "res://assets/cards/spells/common/sangsue_spirituelle.png",
+	"rarity": "common",
+	"description": "Inflige 8 blessures, soigne 6 PV, applique Saignement 2",
+	"cout": 3,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+	  "degats",
+	  "soin",
+      "saignement"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 8
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 6
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "saignement",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "epidemie_devastatrice",
+	"nom": "Épidémie dévastatrice",
+	"illustration": "res://assets/cards/spells/common/epidemie_devastatrice.png",
+	"rarity": "common",
+	"description": "Applique Poison 8",
+	"cout": 4,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+      "poison"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 8
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "jugement_celeste",
+	"nom": "Jugement céleste",
+	"illustration": "res://assets/cards/spells/common/jugement_celeste.png",
+	"rarity": "common",
+	"description": "Inflige 12 blessures, soigne 8 PV, octroie Égide 2",
+	"cout": 5,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+	  "degats",
+	  "soin",
+      "egide"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 12
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 8
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "egide",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "forteresse_de_glace",
+	"nom": "Forteresse de glace",
+	"illustration": "res://assets/cards/spells/common/forteresse_de_glace.png",
+	"rarity": "common",
+	"description": "Octroie Garde 15",
+	"cout": 4,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 15
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "meteor_calcinant",
+	"nom": "Météore calcinant",
+	"illustration": "res://assets/cards/spells/common/meteor_calcinant.png",
+	"rarity": "common",
+	"description": "Inflige 18 blessures",
+	"cout": 4,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+      "degats"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 18
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "transfusion_necrotique",
+	"nom": "Transfusion nécrotique",
+	"illustration": "res://assets/cards/spells/common/transfusion_necrotique.png",
+	"rarity": "common",
+	"description": "Applique Poison 2, soigne 3 PV",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+	  "poison",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 2
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "hemorragie_tenebreuse",
+	"nom": "Hémorragie ténébreuse",
+	"illustration": "res://assets/cards/spells/common/hemorragie_tenebreuse.png",
+	"rarity": "common",
+	"description": "Applique Saignement 3",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+      "saignement"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "saignement",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "benediction_solennelle",
+	"nom": "Bénédiction solennelle",
+	"illustration": "res://assets/cards/spells/common/benediction_solennel.png",
+	"rarity": "common",
+	"description": "Octroie Égide 2",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+      "egide"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "egide",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "mur_de_stalactites",
+	"nom": "Mur de stalactites",
+	"illustration": "res://assets/cards/spells/common/mur_de_stalactite.png",
+	"rarity": "common",
+	"description": "Octroie Garde 6, inflige 2 blessures",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+	  "garde",
+      "degats"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 6
+	  },
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "nova_cendree",
+	"nom": "Nova cendrée",
+	"illustration": "res://assets/cards/spells/common/nova_cendree.png",
+	"rarity": "common",
+	"description": "Inflige 10 blessures",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+      "degats"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 10
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "nuage_de_putrefaction",
+	"nom": "Nuage de putréfaction",
+	"illustration": "res://assets/cards/spells/common/nuage_de_putrefaction.png",
+	"rarity": "common",
+	"description": "Applique Poison 3, applique Fragilité 1",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+	  "poison",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 3
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "vol_d_ombre",
+	"nom": "Vol d'ombre",
+	"illustration": "res://assets/cards/spells/common/vol_dombre.png",
+	"rarity": "common",
+	"description": "Inflige 2 blessures, pioche 1 carte",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+	  "degats",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 2
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "rayon_purificateur",
+	"nom": "Rayon purificateur",
+	"illustration": "res://assets/cards/spells/common/rayon_purificateur.png",
+	"rarity": "common",
+	"description": "Inflige 4 blessures, soigne 4 PV",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+	  "degats",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 4
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "etreinte_du_glacier",
+	"nom": "Étreinte du glacier",
+	"illustration": "res://assets/cards/spells/common/etreinte_du_glacier.png",
+	"rarity": "common",
+	"description": "Applique Gel, pioche 1 carte",
+	"cout": 1,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+	  "gel",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "gel"
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "eruption_volcanique",
+	"nom": "Éruption volcanique",
+	"illustration": "res://assets/cards/spells/common/eruption_volcanique.png",
+	"rarity": "common",
+	"description": "Inflige 6 blessures, applique Fragilité 1",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "sort",
+	  "degats",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 6
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "lame_chantante",
+	"nom": "Lame Chantante",
+	"illustration": "res://assets/cards/weapons/common/lame_chantante.png",
+	"rarity": "common",
+	"description": "+3 ATQ",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "arme",
+      "attaque"
+	],
+	"type": "Arme",
+	"bonus_attaque": 3,
+	"bonus_defense": 0,
+	"bonus_initiative": 0,
+	"bonus_pv": 0,
+	"passif": "",
+	"effet_special": [],
+	"side": "player"
+  },
+  {
+	"id": "trait_des_ruines",
+	"nom": "Trait des Ruines",
+	"artwork": "res://assets/illustrations/spells/common/trait_des_ruines.png",
+	"illustration": "res://assets/cards/spells/common/trait_des_ruines.png",
+	"rarity": "common",
+	"description": "Inflige 4 blessures",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "attaque"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "coup_de_cendre",
+	"nom": "Coup de Cendre",
+	"artwork": "res://assets/illustrations/spells/common/coup_de_cendre.png",
+	"illustration": "res://assets/cards/spells/common/coup_de_cendre.png",
+	"rarity": "common",
+	"description": "Inflige 5 blessures",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "attaque"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 5
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "eclat_funeraire",
+	"nom": "Éclat Funéraire",
+	"artwork": "res://assets/illustrations/spells/common/eclat_funeraire.png",
+	"illustration": "res://assets/cards/spells/common/eclat_funeraire.png",
+	"rarity": "common",
+	"description": "Inflige 7 blessures",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "attaque"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 7
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "pointe_d_obsidienne",
+	"nom": "Pointe d'Obsidienne",
+	"artwork": "res://assets/illustrations/spells/common/pointe_d_obsidienne.png",
+	"illustration": "res://assets/cards/spells/common/pointe_d_obsidienne.png",
+	"rarity": "common",
+	"description": "Inflige 8 blessures",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "attaque"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 8
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "fracas_du_cloitre",
+	"nom": "Fracas du Cloître",
+	"artwork": "res://assets/illustrations/spells/common/fracas_du_cloitre.png",
+	"illustration": "res://assets/cards/spells/common/fracas_du_cloitre.png",
+	"rarity": "common",
+	"description": "Inflige 9 blessures",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "attaque"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 9
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "pluie_de_suie",
+	"nom": "Pluie de Suie",
+	"artwork": "res://assets/illustrations/spells/common/pluie_de_suie.png",
+	"illustration": "res://assets/cards/spells/common/pluie_de_suie.png",
+	"rarity": "common",
+	"description": "Inflige 11 blessures",
+	"cout": 3,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "attaque"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 11
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "marteau_spectral",
+	"nom": "Marteau Spectral",
+	"artwork": "res://assets/illustrations/spells/common/marteau_spectral.png",
+	"illustration": "res://assets/cards/spells/common/marteau_spectral.png",
+	"rarity": "common",
+	"description": "Inflige 12 blessures",
+	"cout": 3,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "attaque"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 12
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "souffle_du_caveau",
+	"nom": "Souffle du Caveau",
+	"artwork": "res://assets/illustrations/spells/common/souffle_du_caveau.png",
+	"illustration": "res://assets/cards/spells/common/souffle_du_caveau.png",
+	"rarity": "common",
+	"description": "Inflige 6 blessures",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "attaque"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 6
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "lueur_du_bucher",
+	"nom": "Lueur du Bûcher",
+	"artwork": "res://assets/illustrations/spells/common/lueur_du_bucher.png",
+	"illustration": "res://assets/cards/spells/common/lueur_du_bucher.png",
+	"rarity": "common",
+	"description": "Inflige 3 blessures, applique Brûlure 1",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "brulure"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 3
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "morsure_du_froid_noir",
+	"nom": "Morsure du Froid Noir",
+	"artwork": "res://assets/illustrations/spells/common/morsure_du_froid_noir.png",
+	"illustration": "res://assets/cards/spells/common/morsure_du_froid_noir.png",
+	"rarity": "common",
+	"description": "Inflige 3 blessures, applique Gel",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "gel"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 3
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "gel"
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "baume_des_cryptes",
+	"nom": "Baume des Cryptes",
+	"artwork": "res://assets/illustrations/spells/common/baume_des_cryptes.png",
+	"illustration": "res://assets/cards/spells/common/baume_des_cryptes.png",
+	"rarity": "common",
+	"description": "Soigne 5 PV",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 5
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "priere_des_ruines",
+	"nom": "Prière des Ruines",
+	"artwork": "res://assets/illustrations/spells/common/priere_des_ruines.png",
+	"illustration": "res://assets/cards/spells/common/priere_des_ruines.png",
+	"rarity": "common",
+	"description": "Soigne 6 PV",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 6
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "souffle_reparateur",
+	"nom": "Souffle Réparateur",
+	"artwork": "res://assets/illustrations/spells/common/souffle_reparateur.png",
+	"illustration": "res://assets/cards/spells/common/souffle_reparateur.png",
+	"rarity": "common",
+	"description": "Soigne 8 PV",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 8
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "grace_du_pelerin",
+	"nom": "Grâce du Pèlerin",
+	"artwork": "res://assets/illustrations/spells/common/grace_du_pelerin.png",
+	"illustration": "res://assets/cards/spells/common/grace_du_pelerin.png",
+	"rarity": "common",
+	"description": "Soigne 9 PV",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 9
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "veille_silencieuse",
+	"nom": "Veille Silencieuse",
+	"artwork": "res://assets/illustrations/spells/common/veille_silencieuse.png",
+	"illustration": "res://assets/cards/spells/common/veille_silencieuse.png",
+	"rarity": "common",
+	"description": "Soigne 12 PV",
+	"cout": 3,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 12
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "rempart_de_suie",
+	"nom": "Rempart de Suie",
+	"artwork": "res://assets/illustrations/spells/common/rempart_de_suie.png",
+	"illustration": "res://assets/cards/spells/common/rempart_de_suie.png",
+	"rarity": "common",
+	"description": "Octroie Garde 4",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "peau_de_pierre_morte",
+	"nom": "Peau de Pierre Morte",
+	"artwork": "res://assets/illustrations/spells/common/peau_de_pierre_morte.png",
+	"illustration": "res://assets/cards/spells/common/peau_de_pierre_morte.png",
+	"rarity": "common",
+	"description": "Octroie Garde 5",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 5
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "cercle_des_veilleurs",
+	"nom": "Cercle des Veilleurs",
+	"artwork": "res://assets/illustrations/spells/common/cercle_des_veilleurs.png",
+	"illustration": "res://assets/cards/spells/common/cercle_des_veilleurs.png",
+	"rarity": "common",
+	"description": "Octroie Garde 8",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 8
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "abri_du_glas",
+	"nom": "Abri du Glas",
+	"artwork": "res://assets/illustrations/spells/common/abri_du_glas.png",
+	"illustration": "res://assets/cards/spells/common/abri_du_glas.png",
+	"rarity": "common",
+	"description": "Octroie Garde 9",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 9
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "mur_des_anciens",
+	"nom": "Mur des Anciens",
+	"artwork": "res://assets/illustrations/spells/common/mur_des_anciens.png",
+	"illustration": "res://assets/cards/spells/common/mur_des_anciens.png",
+	"rarity": "common",
+	"description": "Octroie Garde 12",
+	"cout": 3,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 12
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "venin_des_catacombes",
+	"nom": "Venin des Catacombes",
+	"artwork": "res://assets/illustrations/spells/common/venin_des_catacombes.png",
+	"illustration": "res://assets/cards/spells/common/venin_des_catacombes.png",
+	"rarity": "common",
+	"description": "Applique Poison 2",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "poison"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "fiole_de_moisissure",
+	"nom": "Fiole de Moisissure",
+	"artwork": "res://assets/illustrations/spells/common/fiole_de_moisissure.png",
+	"illustration": "res://assets/cards/spells/common/fiole_de_moisissure.png",
+	"rarity": "common",
+	"description": "Applique Poison 3",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "poison"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "charbon_maudit",
+	"nom": "Charbon Maudit",
+	"artwork": "res://assets/illustrations/spells/common/charbon_maudit.png",
+	"illustration": "res://assets/cards/spells/common/charbon_maudit.png",
+	"rarity": "common",
+	"description": "Applique Brûlure 1",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "brulure"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "haleine_de_braise",
+	"nom": "Haleine de Braise",
+	"artwork": "res://assets/illustrations/spells/common/haleine_de_braise.png",
+	"illustration": "res://assets/cards/spells/common/haleine_de_braise.png",
+	"rarity": "common",
+	"description": "Applique Brûlure 2",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "brulure"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "fil_du_bourreau",
+	"nom": "Fil du Bourreau",
+	"artwork": "res://assets/illustrations/spells/common/fil_du_bourreau.png",
+	"illustration": "res://assets/cards/spells/common/fil_du_bourreau.png",
+	"rarity": "common",
+	"description": "Applique Saignement 1",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "saignement"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "saignement",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "epine_rouge",
+	"nom": "Épine Rouge",
+	"artwork": "res://assets/illustrations/spells/common/epine_rouge.png",
+	"illustration": "res://assets/cards/spells/common/epine_rouge.png",
+	"rarity": "common",
+	"description": "Applique Saignement 2",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "saignement"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "saignement",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "fissure_osseuse",
+	"nom": "Fissure Osseuse",
+	"artwork": "res://assets/illustrations/spells/common/fissure_osseuse.png",
+	"illustration": "res://assets/cards/spells/common/fissure_osseuse.png",
+	"rarity": "common",
+	"description": "Applique Fragilité 1",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "verdict_de_cendre",
+	"nom": "Verdict de Cendre",
+	"artwork": "res://assets/illustrations/spells/common/verdict_de_cendre.png",
+	"illustration": "res://assets/cards/spells/common/verdict_de_cendre.png",
+	"rarity": "common",
+	"description": "Applique Fragilité 2",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "haleine_du_givre",
+	"nom": "Haleine du Givre",
+	"artwork": "res://assets/illustrations/spells/common/haleine_du_givre.png",
+	"illustration": "res://assets/cards/spells/common/haleine_du_givre.png",
+	"rarity": "common",
+	"description": "Applique Gel",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "gel"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "gel"
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "sceau_du_pelerin",
+	"nom": "Sceau du Pèlerin",
+	"artwork": "res://assets/illustrations/spells/common/sceau_du_pelerin.png",
+	"illustration": "res://assets/cards/spells/common/sceau_du_pelerin.png",
+	"rarity": "common",
+	"description": "Octroie Égide 1",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "egide"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "egide",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "rune_de_refuge",
+	"nom": "Rune de Refuge",
+	"artwork": "res://assets/illustrations/spells/common/rune_de_refuge.png",
+	"illustration": "res://assets/cards/spells/common/rune_de_refuge.png",
+	"rarity": "common",
+	"description": "Octroie Garde 6",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 6
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "murmure_du_grimoire",
+	"nom": "Murmure du Grimoire",
+	"artwork": "res://assets/illustrations/spells/common/murmure_du_grimoire.png",
+	"illustration": "res://assets/cards/spells/common/murmure_du_grimoire.png",
+	"rarity": "common",
+	"description": "Pioche 1 carte",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "page_arrachee",
+	"nom": "Page Arrachée",
+	"artwork": "res://assets/illustrations/spells/common/page_arrachee.png",
+	"illustration": "res://assets/cards/spells/common/page_arrachee.png",
+	"rarity": "common",
+	"description": "Pioche 1 carte, soigne 2 PV",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "pioche",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "presage_cendreux",
+	"nom": "Présage Cendreux",
+	"artwork": "res://assets/illustrations/spells/common/presage_cendreux.png",
+	"illustration": "res://assets/cards/spells/common/presage_cendreux.png",
+	"rarity": "common",
+	"description": "Inflige 2 blessures, pioche 1 carte",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 2
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "offrande_de_suie",
+	"nom": "Offrande de Suie",
+	"artwork": "res://assets/illustrations/spells/common/offrande_de_suie.png",
+	"illustration": "res://assets/cards/spells/common/offrande_de_suie.png",
+	"rarity": "common",
+	"description": "Gagne 2 Ressources",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "ressource"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "ressource",
+		"cible": "heros",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "tribut_funeraire",
+	"nom": "Tribut Funéraire",
+	"artwork": "res://assets/illustrations/spells/common/tribut_funeraire.png",
+	"illustration": "res://assets/cards/spells/common/tribut_funeraire.png",
+	"rarity": "common",
+	"description": "Gagne 3 Ressources",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "ressource"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "ressource",
+		"cible": "heros",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "purge_du_cloitre",
+	"nom": "Purge du Cloître",
+	"artwork": "res://assets/illustrations/spells/common/purge_du_cloitre.png",
+	"illustration": "res://assets/cards/spells/common/purge_du_cloitre.png",
+	"rarity": "common",
+	"description": "Retire Poison",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "purification"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "poison",
+		"valeur": 0
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "eau_de_cendre",
+	"nom": "Eau de Cendre",
+	"artwork": "res://assets/illustrations/spells/common/eau_de_cendre.png",
+	"illustration": "res://assets/cards/spells/common/eau_de_cendre.png",
+	"rarity": "common",
+	"description": "Retire Brûlure",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "purification"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "brulure",
+		"valeur": 0
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "repos_du_sang",
+	"nom": "Repos du Sang",
+	"artwork": "res://assets/illustrations/spells/common/repos_du_sang.png",
+	"illustration": "res://assets/cards/spells/common/repos_du_sang.png",
+	"rarity": "common",
+	"description": "Retire Saignement",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "purification"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "saignement",
+		"valeur": 0
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "clarte_du_givre",
+	"nom": "Clarté du Givre",
+	"artwork": "res://assets/illustrations/spells/common/clarte_du_givre.png",
+	"illustration": "res://assets/cards/spells/common/clarte_du_givre.png",
+	"rarity": "common",
+	"description": "Retire Gel",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "purification"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "gel",
+		"valeur": 0
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "serment_intact",
+	"nom": "Serment Intact",
+	"artwork": "res://assets/illustrations/spells/common/serment_intact.png",
+	"illustration": "res://assets/cards/spells/common/serment_intact.png",
+	"rarity": "common",
+	"description": "Retire Fragilité",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "purification"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "fragilite",
+		"valeur": 0
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "brisure_de_garde",
+	"nom": "Brisure de Garde",
+	"artwork": "res://assets/illustrations/spells/common/brisure_de_garde.png",
+	"illustration": "res://assets/cards/spells/common/brisure_de_garde.png",
+	"rarity": "common",
+	"description": "Dissipe Garde",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "rupture"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "ennemi",
+		"statut": "garde",
+		"valeur": 0
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "suture_noire",
+	"nom": "Suture Noire",
+	"artwork": "res://assets/illustrations/spells/common/suture_noire.png",
+	"illustration": "res://assets/cards/spells/common/suture_noire.png",
+	"rarity": "common",
+	"description": "Retire Saignement, soigne 3 PV",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "purification",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "saignement",
+		"valeur": 0
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "fumigation_sacree",
+	"nom": "Fumigation Sacrée",
+	"artwork": "res://assets/illustrations/spells/common/fumigation_sacree.png",
+	"illustration": "res://assets/cards/spells/common/fumigation_sacree.png",
+	"rarity": "common",
+	"description": "Retire Poison, soigne 3 PV",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "purification",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "poison",
+		"valeur": 0
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "cendre_apaisante",
+	"nom": "Cendre Apaisante",
+	"artwork": "res://assets/illustrations/spells/common/cendre_apaisante.png",
+	"illustration": "res://assets/cards/spells/common/cendre_apaisante.png",
+	"rarity": "common",
+	"description": "Retire Brûlure, octroie Garde 3",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "purification",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "brulure",
+		"valeur": 0
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "encens_venimeux",
+	"nom": "Encens Venimeux",
+	"artwork": "res://assets/illustrations/spells/uncommon/encens_venimeux.png",
+	"illustration": "res://assets/cards/spells/uncommon/encens_venimeux.png",
+	"rarity": "uncommon",
+	"description": "Inflige 6 blessures, applique Poison 2",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "poison"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 6
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "brandon_penitent",
+	"nom": "Brandon Pénitent",
+	"artwork": "res://assets/illustrations/spells/uncommon/brandon_penitent.png",
+	"illustration": "res://assets/cards/spells/uncommon/brandon_penitent.png",
+	"rarity": "uncommon",
+	"description": "Inflige 6 blessures, applique Brûlure 2",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "brulure"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 6
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "entaille_du_glas",
+	"nom": "Entaille du Glas",
+	"artwork": "res://assets/illustrations/spells/uncommon/entaille_du_glas.png",
+	"illustration": "res://assets/cards/spells/uncommon/entaille_du_glas.png",
+	"rarity": "uncommon",
+	"description": "Inflige 5 blessures, applique Saignement 2",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "saignement"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 5
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "saignement",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "craquement_funebre",
+	"nom": "Craquement Funèbre",
+	"artwork": "res://assets/illustrations/spells/uncommon/craquement_funebre.png",
+	"illustration": "res://assets/cards/spells/uncommon/craquement_funebre.png",
+	"rarity": "uncommon",
+	"description": "Inflige 4 blessures, applique Fragilité 2",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 4
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "prison_du_souffle",
+	"nom": "Prison du Souffle",
+	"artwork": "res://assets/illustrations/spells/uncommon/prison_du_souffle.png",
+	"illustration": "res://assets/cards/spells/uncommon/prison_du_souffle.png",
+	"rarity": "uncommon",
+	"description": "Inflige 5 blessures, applique Gel",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "gel"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 5
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "gel"
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "communion_cendree",
+	"nom": "Communion Cendrée",
+	"artwork": "res://assets/illustrations/spells/uncommon/communion_cendree.png",
+	"illustration": "res://assets/cards/spells/uncommon/communion_cendree.png",
+	"rarity": "uncommon",
+	"description": "Inflige 7 blessures, soigne 4 PV",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 7
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "assaut_du_rempart",
+	"nom": "Assaut du Rempart",
+	"artwork": "res://assets/illustrations/spells/uncommon/assaut_du_rempart.png",
+	"illustration": "res://assets/cards/spells/uncommon/assaut_du_rempart.png",
+	"rarity": "uncommon",
+	"description": "Inflige 7 blessures, octroie Garde 5",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 7
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 5
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "onction_du_rempart",
+	"nom": "Onction du Rempart",
+	"artwork": "res://assets/illustrations/spells/uncommon/onction_du_rempart.png",
+	"illustration": "res://assets/cards/spells/uncommon/onction_du_rempart.png",
+	"rarity": "uncommon",
+	"description": "Soigne 7 PV, octroie Garde 5",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "soin",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 7
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 5
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "benediction_voilee",
+	"nom": "Bénédiction Voilée",
+	"artwork": "res://assets/illustrations/spells/uncommon/benediction_voilee.png",
+	"illustration": "res://assets/cards/spells/uncommon/benediction_voilee.png",
+	"rarity": "uncommon",
+	"description": "Soigne 6 PV, octroie Égide 1",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "soin",
+      "egide"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 6
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "egide",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "archives_du_veilleur",
+	"nom": "Archives du Veilleur",
+	"artwork": "res://assets/illustrations/spells/uncommon/archives_du_veilleur.png",
+	"illustration": "res://assets/cards/spells/uncommon/archives_du_veilleur.png",
+	"rarity": "uncommon",
+	"description": "Octroie Garde 8, pioche 1 carte",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "garde",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 8
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "lecon_du_corbillard",
+	"nom": "Leçon du Corbillard",
+	"artwork": "res://assets/illustrations/spells/uncommon/lecon_du_corbillard.png",
+	"illustration": "res://assets/cards/spells/uncommon/lecon_du_corbillard.png",
+	"rarity": "uncommon",
+	"description": "Inflige 4 blessures, pioche 1 carte",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 4
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "peste_des_fissures",
+	"nom": "Peste des Fissures",
+	"artwork": "res://assets/illustrations/spells/uncommon/peste_des_fissures.png",
+	"illustration": "res://assets/cards/spells/uncommon/peste_des_fissures.png",
+	"rarity": "uncommon",
+	"description": "Applique Poison 4, applique Fragilité 1",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "poison",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 4
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "braise_debilitante",
+	"nom": "Braise Débilitante",
+	"artwork": "res://assets/illustrations/spells/uncommon/braise_debilitante.png",
+	"illustration": "res://assets/cards/spells/uncommon/braise_debilitante.png",
+	"rarity": "uncommon",
+	"description": "Applique Brûlure 3, applique Fragilité 1",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "brulure",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 3
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "saignee_des_faibles",
+	"nom": "Saignée des Faibles",
+	"artwork": "res://assets/illustrations/spells/uncommon/saignee_des_faibles.png",
+	"illustration": "res://assets/cards/spells/uncommon/saignee_des_faibles.png",
+	"rarity": "uncommon",
+	"description": "Applique Saignement 3, applique Fragilité 1",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "saignement",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "saignement",
+		"valeur": 3
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "chute_du_bastion",
+	"nom": "Chute du Bastion",
+	"artwork": "res://assets/illustrations/spells/uncommon/chute_du_bastion.png",
+	"illustration": "res://assets/cards/spells/uncommon/chute_du_bastion.png",
+	"rarity": "uncommon",
+	"description": "Dissipe Garde, inflige 6 blessures",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "rupture",
+      "attaque"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "ennemi",
+		"statut": "garde",
+		"valeur": 0
+	  },
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 6
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "offrande_du_scribe",
+	"nom": "Offrande du Scribe",
+	"artwork": "res://assets/illustrations/spells/uncommon/offrande_du_scribe.png",
+	"illustration": "res://assets/cards/spells/uncommon/offrande_du_scribe.png",
+	"rarity": "uncommon",
+	"description": "Gagne 3 Ressources, pioche 1 carte",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "ressource",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "ressource",
+		"cible": "heros",
+		"valeur": 3
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "dime_du_sanctuaire",
+	"nom": "Dîme du Sanctuaire",
+	"artwork": "res://assets/illustrations/spells/uncommon/dime_du_sanctuaire.png",
+	"illustration": "res://assets/cards/spells/uncommon/dime_du_sanctuaire.png",
+	"rarity": "uncommon",
+	"description": "Gagne 3 Ressources, octroie Garde 4",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "ressource",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "ressource",
+		"cible": "heros",
+		"valeur": 3
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "antidote_des_moines",
+	"nom": "Antidote des Moines",
+	"artwork": "res://assets/illustrations/spells/uncommon/antidote_des_moines.png",
+	"illustration": "res://assets/cards/spells/uncommon/antidote_des_moines.png",
+	"rarity": "uncommon",
+	"description": "Retire Poison, soigne 6 PV",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "purification",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "poison",
+		"valeur": 0
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 6
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "cendre_etouffante",
+	"nom": "Cendre Étouffante",
+	"artwork": "res://assets/illustrations/spells/uncommon/cendre_etouffante.png",
+	"illustration": "res://assets/cards/spells/uncommon/cendre_etouffante.png",
+	"rarity": "uncommon",
+	"description": "Retire Brûlure, octroie Garde 6",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "purification",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "brulure",
+		"valeur": 0
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 6
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "fil_referme",
+	"nom": "Fil Refermé",
+	"artwork": "res://assets/illustrations/spells/uncommon/fil_referme.png",
+	"illustration": "res://assets/cards/spells/uncommon/fil_referme.png",
+	"rarity": "uncommon",
+	"description": "Retire Saignement, soigne 6 PV",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "purification",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "saignement",
+		"valeur": 0
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 6
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "esprit_lucide",
+	"nom": "Esprit Lucide",
+	"artwork": "res://assets/illustrations/spells/uncommon/esprit_lucide.png",
+	"illustration": "res://assets/cards/spells/uncommon/esprit_lucide.png",
+	"rarity": "uncommon",
+	"description": "Retire Fragilité, pioche 1 carte",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "purification",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "fragilite",
+		"valeur": 0
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "degel_sacre",
+	"nom": "Dégel Sacré",
+	"artwork": "res://assets/illustrations/spells/uncommon/degel_sacre.png",
+	"illustration": "res://assets/cards/spells/uncommon/degel_sacre.png",
+	"rarity": "uncommon",
+	"description": "Retire Gel, octroie Égide 1",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "purification",
+      "egide"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "gel",
+		"valeur": 0
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "egide",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "morsure_miasmatique",
+	"nom": "Morsure Miasmatique",
+	"artwork": "res://assets/illustrations/spells/uncommon/morsure_miasmatique.png",
+	"illustration": "res://assets/cards/spells/uncommon/morsure_miasmatique.png",
+	"rarity": "uncommon",
+	"description": "Inflige 8 blessures, applique Poison 2",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "poison"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 8
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "sceau_ardent",
+	"nom": "Sceau Ardent",
+	"artwork": "res://assets/illustrations/spells/uncommon/sceau_ardent.png",
+	"illustration": "res://assets/cards/spells/uncommon/sceau_ardent.png",
+	"rarity": "uncommon",
+	"description": "Inflige 8 blessures, applique Brûlure 2",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "brulure"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 8
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "lame_invisible",
+	"nom": "Lame Invisible",
+	"artwork": "res://assets/illustrations/spells/uncommon/lame_invisible.png",
+	"illustration": "res://assets/cards/spells/uncommon/lame_invisible.png",
+	"rarity": "uncommon",
+	"description": "Inflige 8 blessures, applique Saignement 2",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "saignement"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 8
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "saignement",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "resurrection_pale",
+	"nom": "Résurrection Pâle",
+	"artwork": "res://assets/illustrations/spells/uncommon/resurrection_pale.png",
+	"illustration": "res://assets/cards/spells/uncommon/resurrection_pale.png",
+	"rarity": "uncommon",
+	"description": "Soigne 10 PV",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 10
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "bastion_funeraire",
+	"nom": "Bastion Funéraire",
+	"artwork": "res://assets/illustrations/spells/uncommon/bastion_funeraire.png",
+	"illustration": "res://assets/cards/spells/uncommon/bastion_funeraire.png",
+	"rarity": "uncommon",
+	"description": "Octroie Garde 12",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 12
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "venin_concentre",
+	"nom": "Venin Concentré",
+	"artwork": "res://assets/illustrations/spells/uncommon/venin_concentre.png",
+	"illustration": "res://assets/cards/spells/uncommon/venin_concentre.png",
+	"rarity": "uncommon",
+	"description": "Applique Poison 5",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "poison"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 5
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "double_sceau",
+	"nom": "Double Sceau",
+	"artwork": "res://assets/illustrations/spells/uncommon/double_sceau.png",
+	"illustration": "res://assets/cards/spells/uncommon/double_sceau.png",
+	"rarity": "uncommon",
+	"description": "Octroie Égide 2",
+	"cout": 4,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "egide"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "egide",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "memoire_interdite",
+	"nom": "Mémoire Interdite",
+	"artwork": "res://assets/illustrations/spells/uncommon/memoire_interdite.png",
+	"illustration": "res://assets/cards/spells/uncommon/memoire_interdite.png",
+	"rarity": "uncommon",
+	"description": "Pioche 1 carte, gagne 2 Ressources",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "pioche",
+      "ressource"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  },
+	  {
+		"type": "ressource",
+		"cible": "heros",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "pluie_des_condamnes",
+	"nom": "Pluie des Condamnés",
+	"artwork": "res://assets/illustrations/spells/rare/pluie_des_condamnes.png",
+	"illustration": "res://assets/cards/spells/rare/pluie_des_condamnes.png",
+	"rarity": "rare",
+	"description": "Inflige 12 blessures, applique Brûlure 3",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "brulure"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 12
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "peste_du_tombeau",
+	"nom": "Peste du Tombeau",
+	"artwork": "res://assets/illustrations/spells/rare/peste_du_tombeau.png",
+	"illustration": "res://assets/cards/spells/rare/peste_du_tombeau.png",
+	"rarity": "rare",
+	"description": "Inflige 10 blessures, applique Poison 4",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "poison"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 10
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "danse_des_ecorches",
+	"nom": "Danse des Écorchés",
+	"artwork": "res://assets/illustrations/spells/rare/danse_des_ecorches.png",
+	"illustration": "res://assets/cards/spells/rare/danse_des_ecorches.png",
+	"rarity": "rare",
+	"description": "Inflige 10 blessures, applique Saignement 4",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "saignement"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 10
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "saignement",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "sentence_de_verre",
+	"nom": "Sentence de Verre",
+	"artwork": "res://assets/illustrations/spells/rare/sentence_de_verre.png",
+	"illustration": "res://assets/cards/spells/rare/sentence_de_verre.png",
+	"rarity": "rare",
+	"description": "Inflige 8 blessures, applique Fragilité 3",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 8
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "hiver_du_silence",
+	"nom": "Hiver du Silence",
+	"artwork": "res://assets/illustrations/spells/rare/hiver_du_silence.png",
+	"illustration": "res://assets/cards/spells/rare/hiver_du_silence.png",
+	"rarity": "rare",
+	"description": "Inflige 8 blessures, applique Gel, pioche 1 carte",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+	  "gel",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 8
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "gel"
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "liturgie_du_rempart",
+	"nom": "Liturgie du Rempart",
+	"artwork": "res://assets/illustrations/spells/rare/liturgie_du_rempart.png",
+	"illustration": "res://assets/cards/spells/rare/liturgie_du_rempart.png",
+	"rarity": "rare",
+	"description": "Soigne 12 PV, octroie Garde 10",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "soin",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 12
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 10
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "pacte_inviolable",
+	"nom": "Pacte Inviolable",
+	"artwork": "res://assets/illustrations/spells/rare/pacte_inviolable.png",
+	"illustration": "res://assets/cards/spells/rare/pacte_inviolable.png",
+	"rarity": "rare",
+	"description": "Soigne 10 PV, octroie Égide 2",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "soin",
+      "egide"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 10
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "egide",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "communion_des_cendres",
+	"nom": "Communion des Cendres",
+	"artwork": "res://assets/illustrations/spells/rare/communion_des_cendres.png",
+	"illustration": "res://assets/cards/spells/rare/communion_des_cendres.png",
+	"rarity": "rare",
+	"description": "Inflige 10 blessures, soigne 8 PV",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 10
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 8
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "contrepoids_spectral",
+	"nom": "Contrepoids Spectral",
+	"artwork": "res://assets/illustrations/spells/rare/contrepoids_spectral.png",
+	"illustration": "res://assets/cards/spells/rare/contrepoids_spectral.png",
+	"rarity": "rare",
+	"description": "Inflige 10 blessures, octroie Garde 8",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 10
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 8
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "effondrement_des_defenses",
+	"nom": "Effondrement des Défenses",
+	"artwork": "res://assets/illustrations/spells/rare/effondrement_des_defenses.png",
+	"illustration": "res://assets/cards/spells/rare/effondrement_des_defenses.png",
+	"rarity": "rare",
+	"description": "Dissipe Garde, inflige 12 blessures",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "rupture",
+      "attaque"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "ennemi",
+		"statut": "garde",
+		"valeur": 0
+	  },
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 12
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "couronne_de_peste",
+	"nom": "Couronne de Peste",
+	"artwork": "res://assets/illustrations/spells/rare/couronne_de_peste.png",
+	"illustration": "res://assets/cards/spells/rare/couronne_de_peste.png",
+	"rarity": "rare",
+	"description": "Applique Poison 5, applique Fragilité 2",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "poison",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 5
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "noces_du_brasier",
+	"nom": "Noces du Brasier",
+	"artwork": "res://assets/illustrations/spells/rare/noces_du_brasier.png",
+	"illustration": "res://assets/cards/spells/rare/noces_du_brasier.png",
+	"rarity": "rare",
+	"description": "Applique Brûlure 4, applique Saignement 2",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "brulure",
+      "saignement"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 4
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "saignement",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "absolution_des_trois_maux",
+	"nom": "Absolution des Trois Maux",
+	"artwork": "res://assets/illustrations/spells/rare/absolution_des_trois_maux.png",
+	"illustration": "res://assets/cards/spells/rare/absolution_des_trois_maux.png",
+	"rarity": "rare",
+	"description": "Retire Poison, retire Brûlure, retire Saignement",
+	"cout": 3,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "purification"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "poison",
+		"valeur": 0
+	  },
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "brulure",
+		"valeur": 0
+	  },
+	  {
+		"type": "retrait_statut",
+		"cible": "heros",
+		"statut": "saignement",
+		"valeur": 0
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "tribut_de_l_archiviste",
+	"nom": "Tribut de l'Archiviste",
+	"artwork": "res://assets/illustrations/spells/rare/tribut_de_l_archiviste.png",
+	"illustration": "res://assets/cards/spells/rare/tribut_de_l_archiviste.png",
+	"rarity": "rare",
+	"description": "Gagne 4 Ressources, pioche 1 carte",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "ressource",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "ressource",
+		"cible": "heros",
+		"valeur": 4
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "rempart_des_mille_noms",
+	"nom": "Rempart des Mille Noms",
+	"artwork": "res://assets/illustrations/spells/rare/rempart_des_mille_noms.png",
+	"illustration": "res://assets/cards/spells/rare/rempart_des_mille_noms.png",
+	"rarity": "rare",
+	"description": "Octroie Garde 12, pioche 1 carte",
+	"cout": 4,
+	"valeur_de_ressource": 3,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "garde",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 12
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "mot_de_ruine",
+	"nom": "Mot de Ruine",
+	"artwork": "res://assets/illustrations/spells/legendary/mot_de_ruine.png",
+	"illustration": "res://assets/cards/spells/legendary/mot_de_ruine.png",
+	"rarity": "legendary",
+	"description": "Inflige 20 blessures",
+	"cout": 5,
+	"valeur_de_ressource": 4,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+      "attaque"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 20
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "soleil_des_cendres",
+	"nom": "Soleil des Cendres",
+	"artwork": "res://assets/illustrations/spells/legendary/soleil_des_cendres.png",
+	"illustration": "res://assets/cards/spells/legendary/soleil_des_cendres.png",
+	"rarity": "legendary",
+	"description": "Inflige 16 blessures, applique Brûlure 4",
+	"cout": 5,
+	"valeur_de_ressource": 4,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+      "brulure"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 16
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 4
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "banquet_de_la_vermine",
+	"nom": "Banquet de la Vermine",
+	"artwork": "res://assets/illustrations/spells/legendary/banquet_de_la_vermine.png",
+	"illustration": "res://assets/cards/spells/legendary/banquet_de_la_vermine.png",
+	"rarity": "legendary",
+	"description": "Inflige 14 blessures, applique Poison 5, applique Fragilité 2",
+	"cout": 6,
+	"valeur_de_ressource": 4,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+	  "poison",
+      "fragilite"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 14
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 5
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "fragilite",
+		"valeur": 2
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "cantique_du_sang",
+	"nom": "Cantique du Sang",
+	"artwork": "res://assets/illustrations/spells/legendary/cantique_du_sang.png",
+	"illustration": "res://assets/cards/spells/legendary/cantique_du_sang.png",
+	"rarity": "legendary",
+	"description": "Inflige 14 blessures, applique Saignement 5, soigne 6 PV",
+	"cout": 6,
+	"valeur_de_ressource": 4,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+	  "saignement",
+      "soin"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 14
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "saignement",
+		"valeur": 5
+	  },
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 6
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "silence_eternel",
+	"nom": "Silence Éternel",
+	"artwork": "res://assets/illustrations/spells/legendary/silence_eternel.png",
+	"illustration": "res://assets/cards/spells/legendary/silence_eternel.png",
+	"rarity": "legendary",
+	"description": "Inflige 12 blessures, applique Gel, pioche 1 carte",
+	"cout": 5,
+	"valeur_de_ressource": 4,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "attaque",
+	  "gel",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 12
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "gel"
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "miracle_du_dernier_mur",
+	"nom": "Miracle du Dernier Mur",
+	"artwork": "res://assets/illustrations/spells/legendary/miracle_du_dernier_mur.png",
+	"illustration": "res://assets/cards/spells/legendary/miracle_du_dernier_mur.png",
+	"rarity": "legendary",
+	"description": "Soigne 18 PV, octroie Garde 14",
+	"cout": 5,
+	"valeur_de_ressource": 4,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "soin",
+      "garde"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 18
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 14
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "serment_des_incorruptibles",
+	"nom": "Serment des Incorruptibles",
+	"artwork": "res://assets/illustrations/spells/legendary/serment_des_incorruptibles.png",
+	"illustration": "res://assets/cards/spells/legendary/serment_des_incorruptibles.png",
+	"rarity": "legendary",
+	"description": "Soigne 14 PV, octroie Égide 3, pioche 1 carte",
+	"cout": 6,
+	"valeur_de_ressource": 4,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "soin",
+	  "egide",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "heros",
+		"valeur": 14
+	  },
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "egide",
+		"valeur": 3
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "chute_de_la_citadelle",
+	"nom": "Chute de la Citadelle",
+	"artwork": "res://assets/illustrations/spells/legendary/chute_de_la_citadelle.png",
+	"illustration": "res://assets/cards/spells/legendary/chute_de_la_citadelle.png",
+	"rarity": "legendary",
+	"description": "Dissipe Garde, inflige 18 blessures",
+	"cout": 5,
+	"valeur_de_ressource": 4,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "rupture",
+      "attaque"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "retrait_statut",
+		"cible": "ennemi",
+		"statut": "garde",
+		"valeur": 0
+	  },
+	  {
+		"type": "degats",
+		"cible": "ennemi",
+		"valeur": 18
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "concorde_des_fleaux",
+	"nom": "Concorde des Fléaux",
+	"artwork": "res://assets/illustrations/spells/legendary/concorde_des_fleaux.png",
+	"illustration": "res://assets/cards/spells/legendary/concorde_des_fleaux.png",
+	"rarity": "legendary",
+	"description": "Applique Poison 6, applique Brûlure 4, applique Saignement 3",
+	"cout": 6,
+	"valeur_de_ressource": 4,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "poison",
+	  "brulure",
+      "saignement"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "poison",
+		"valeur": 6
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "brulure",
+		"valeur": 4
+	  },
+	  {
+		"type": "statut",
+		"cible": "ennemi",
+		"statut": "saignement",
+		"valeur": 3
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "testament_du_veilleur",
+	"nom": "Testament du Veilleur",
+	"artwork": "res://assets/illustrations/spells/legendary/testament_du_veilleur.png",
+	"illustration": "res://assets/cards/spells/legendary/testament_du_veilleur.png",
+	"rarity": "legendary",
+	"description": "Octroie Garde 16, gagne 4 Ressources, pioche 1 carte",
+	"cout": 6,
+	"valeur_de_ressource": 4,
+	"extension": "regne_de_malakor",
+	"tags": [
+	  "booster_pool",
+	  "sort",
+	  "garde",
+	  "ressource",
+      "pioche"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "heros",
+		"statut": "garde",
+		"valeur": 16
+	  },
+	  {
+		"type": "ressource",
+		"cible": "heros",
+		"valeur": 4
+	  },
+	  {
+		"type": "pioche",
+		"cible": "heros",
+		"valeur": 1
+	  }
+	],
+	"side": "player"
+  },
+  {
+	"id": "enemy_ash_swipe",
+	"nom": "Griffe de Cendre",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige les degats d'Attaque du monstre",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_prototype",
+	"tags": [
+	  "enemy",
+      "cendres"
+	],
+	"ai_tags": [
+	  "offense",
+      "immediate"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 0
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_ember_hook",
+	"nom": "Crochet de Braise",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige les degats d'Attaque du monstre +2",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_prototype",
+	"tags": [
+	  "enemy",
+      "cendres"
+	],
+	"ai_tags": [
+	  "offense",
+      "immediate"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 2
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_cinder_crush",
+	"nom": "Ecrasement Calcinant",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige les degats d'Attaque du monstre +4",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "enemy_prototype",
+	"tags": [
+	  "enemy",
+      "cendres"
+	],
+	"ai_tags": [
+	  "offense",
+      "finisher"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 4
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_ash_guard",
+	"nom": "Croute de Suie",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Octroie Garde 4",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_prototype",
+	"tags": [
+	  "enemy",
+      "cendres"
+	],
+	"ai_tags": [
+      "defense"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "soi",
+		"statut": "Garde",
+		"valeur": 4
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_smoldering_bite",
+	"nom": "Morsure Couveuse",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Attaque, applique Brûlure 1",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_prototype",
+	"tags": [
+	  "enemy",
+      "cendres"
+	],
+	"ai_tags": [
+	  "offense",
+      "control"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 0
+	  },
+	  {
+		"type": "statut",
+		"cible": "adversaire",
+		"statut": "Brulure",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_ash_feast",
+	"nom": "Festin de Cendres",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Soigne 5 PV",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "enemy_prototype",
+	"tags": [
+	  "enemy",
+      "cendres"
+	],
+	"ai_tags": [
+      "healing"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "soi",
+		"valeur": 5
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_ember_idol",
+	"nom": "Idole Fumante",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Permanent, +1 ATQ",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_prototype",
+	"tags": [
+	  "enemy",
+      "cendres"
+	],
+	"ai_tags": [
+	  "setup",
+      "permanent"
+	],
+	"type": "Talisman",
+	"effets_persistants": [
+	  {
+		"type": "attaque",
+		"cible": "soi",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_bone_slash",
+	"nom": "Taille d'Os",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige les degats d'Attaque du monstre",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_crypt",
+	"tags": [
+	  "enemy",
+      "os"
+	],
+	"ai_tags": [
+	  "offense",
+      "immediate"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 0
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_bone_crush",
+	"nom": "Heurt du Tibia",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige les degats d'Attaque du monstre +2",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_crypt",
+	"tags": [
+	  "enemy",
+      "os"
+	],
+	"ai_tags": [
+      "offense"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 2
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_bone_bulwark",
+	"nom": "Rempart d'Os",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Octroie Garde 5",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_crypt",
+	"tags": [
+	  "enemy",
+      "os"
+	],
+	"ai_tags": [
+      "defense"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "soi",
+		"statut": "Garde",
+		"valeur": 5
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_grave_mend",
+	"nom": "Suture Funeraire",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Soigne 6 PV",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "enemy_crypt",
+	"tags": [
+	  "enemy",
+      "crypte"
+	],
+	"ai_tags": [
+      "healing"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "soi",
+		"valeur": 6
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_crypt_hex",
+	"nom": "Malefice Sepulcral",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Attaque, applique Fragilité 1",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_crypt",
+	"tags": [
+	  "enemy",
+      "crypte"
+	],
+	"ai_tags": [
+	  "offense",
+      "control"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 0
+	  },
+	  {
+		"type": "statut",
+		"cible": "adversaire",
+		"statut": "Fragilite",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_ossuary_idol",
+	"nom": "Idole de l'Ossuaire",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Permanent, +1 ATQ",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_crypt",
+	"tags": [
+	  "enemy",
+      "crypte"
+	],
+	"ai_tags": [
+	  "setup",
+      "permanent"
+	],
+	"type": "Talisman",
+	"effets_persistants": [
+	  {
+		"type": "attaque",
+		"cible": "soi",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_silent_cut",
+	"nom": "Entaille Muette",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige les degats d'Attaque du monstre",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_cathedral",
+	"tags": [
+	  "enemy",
+      "cathedrale"
+	],
+	"ai_tags": [
+	  "offense",
+      "immediate"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 0
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_glass_shard",
+	"nom": "Eclat de Penitent",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Attaque, applique Saignement 1",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_cathedral",
+	"tags": [
+	  "enemy",
+      "verre"
+	],
+	"ai_tags": [
+	  "offense",
+      "control"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 0
+	  },
+	  {
+		"type": "statut",
+		"cible": "adversaire",
+		"statut": "Saignement",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_resonant_guard",
+	"nom": "Voile Resonant",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Octroie Garde 6",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_cathedral",
+	"tags": [
+	  "enemy",
+      "cathedrale"
+	],
+	"ai_tags": [
+      "defense"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "soi",
+		"statut": "Garde",
+		"valeur": 6
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_knell",
+	"nom": "Coup de Glas",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige les degats d'Attaque du monstre +4",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "enemy_cathedral",
+	"tags": [
+	  "enemy",
+      "cloche"
+	],
+	"ai_tags": [
+	  "offense",
+      "finisher"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 4
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_silent_weakness",
+	"nom": "Hymne de Ruine",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Applique Fragilité 1",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_cathedral",
+	"tags": [
+	  "enemy",
+      "cathedrale"
+	],
+	"ai_tags": [
+      "control"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "adversaire",
+		"statut": "Fragilite",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_silent_refrain",
+	"nom": "Refrain Eternel",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Soigne 5 PV",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "enemy_cathedral",
+	"tags": [
+	  "enemy",
+      "cathedrale"
+	],
+	"ai_tags": [
+      "healing"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "soi",
+		"valeur": 5
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_echo_idol",
+	"nom": "Relique de l'Echo",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Permanent, +1 ATQ",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_cathedral",
+	"tags": [
+	  "enemy",
+      "cathedrale"
+	],
+	"ai_tags": [
+	  "setup",
+      "permanent"
+	],
+	"type": "Talisman",
+	"effets_persistants": [
+	  {
+		"type": "attaque",
+		"cible": "soi",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_plague_touch",
+	"nom": "Toucher de Pestilence",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Attaque, applique Poison 1",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+	  "corrupteur",
+      "statut"
+	],
+	"ai_tags": [
+	  "offense",
+	  "control",
+      "status"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 0
+	  },
+	  {
+		"type": "statut",
+		"cible": "adversaire",
+		"statut": "Poison",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_blood_curse",
+	"nom": "Malédiction du Sang",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Attaque, applique Saignement 1",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+	  "corrupteur",
+      "statut"
+	],
+	"ai_tags": [
+	  "offense",
+	  "control",
+      "status"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 0
+	  },
+	  {
+		"type": "statut",
+		"cible": "adversaire",
+		"statut": "Saignement",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_frosted_doom",
+	"nom": "Entrave de Givre",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Applique Gel",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+	  "corrupteur",
+      "statut"
+	],
+	"ai_tags": [
+	  "control",
+      "status"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "adversaire",
+		"statut": "Gel"
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_withering_hex",
+	"nom": "Hexe de Dépérissement",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Applique Fragilité 1, applique Brûlure 1",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+	  "corrupteur",
+      "statut"
+	],
+	"ai_tags": [
+	  "control",
+      "status"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "adversaire",
+		"statut": "Fragilite",
+		"valeur": 1
+	  },
+	  {
+		"type": "statut",
+		"cible": "adversaire",
+		"statut": "Brulure",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_affliction_burst",
+	"nom": "Décharge d'Affliction",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Inflige les dégâts d'Attaque du monstre +3",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+      "corrupteur"
+	],
+	"ai_tags": [
+	  "offense",
+      "finisher"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 3
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_cleric_mend",
+	"nom": "Grâce Réparatrice",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Soigne 7 PV",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+	  "clerc",
+      "soin"
+	],
+	"ai_tags": [
+      "healing"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "soi",
+		"valeur": 7
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_cleric_benediction",
+	"nom": "Bénédiction de Fer",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Soigne 5 PV, octroie Garde 3",
+	"cout": 2,
+	"valeur_de_ressource": 2,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+	  "clerc",
+      "soin"
+	],
+	"ai_tags": [
+	  "healing",
+      "defense"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "soin",
+		"cible": "soi",
+		"valeur": 5
+	  },
+	  {
+		"type": "statut",
+		"cible": "soi",
+		"statut": "Garde",
+		"valeur": 3
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_cleric_smite",
+	"nom": "Châtiment Liturgique",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige les dégâts d'Attaque du monstre +1",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+      "clerc"
+	],
+	"ai_tags": [
+      "offense"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_cleric_judgment",
+	"nom": "Jugement du Sanctuaire",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Inflige les dégâts d'Attaque du monstre +4",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+      "clerc"
+	],
+	"ai_tags": [
+	  "offense",
+      "finisher"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 4
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_cleric_reliquary",
+	"nom": "Reliquaire du Pénitent",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Permanent, +1 ATQ",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+      "clerc"
+	],
+	"ai_tags": [
+	  "setup",
+      "permanent"
+	],
+	"type": "Talisman",
+	"effets_persistants": [
+	  {
+		"type": "attaque",
+		"cible": "soi",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_soul_siphon",
+	"nom": "Siphon d'Âme",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Attaque, soigne 3 PV",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+	  "necromancien",
+      "drain"
+	],
+	"ai_tags": [
+	  "offense",
+	  "healing",
+      "drain"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 0
+	  },
+	  {
+		"type": "soin",
+		"cible": "soi",
+		"valeur": 3
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_grave_leech",
+	"nom": "Sangsue Sépulcrale",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Inflige les dégâts d'Attaque du monstre +2, soigne 2 PV",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+	  "necromancien",
+      "drain"
+	],
+	"ai_tags": [
+	  "offense",
+	  "healing",
+      "drain"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 2
+	  },
+	  {
+		"type": "soin",
+		"cible": "soi",
+		"valeur": 2
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_death_tithe",
+	"nom": "Dîme des Morts",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Inflige les dégâts d'Attaque du monstre +4, soigne 1 PV",
+	"cout": 3,
+	"valeur_de_ressource": 2,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+	  "necromancien",
+      "drain"
+	],
+	"ai_tags": [
+	  "offense",
+	  "healing",
+	  "drain",
+      "finisher"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "degats",
+		"cible": "adversaire",
+		"valeur": 4
+	  },
+	  {
+		"type": "soin",
+		"cible": "soi",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_death_mark",
+	"nom": "Marque Mortuaire",
+	"illustration": "",
+	"rarity": "common",
+	"description": "Applique Fragilité 1",
+	"cout": 1,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+      "necromancien"
+	],
+	"ai_tags": [
+	  "control",
+      "setup"
+	],
+	"type": "Sort",
+	"effets": [
+	  {
+		"type": "statut",
+		"cible": "adversaire",
+		"statut": "Fragilite",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  },
+  {
+	"id": "enemy_marrow_reliquary",
+	"nom": "Reliquaire de Moelle",
+	"illustration": "",
+	"rarity": "uncommon",
+	"description": "Permanent, +1 ATQ",
+	"cout": 2,
+	"valeur_de_ressource": 1,
+	"extension": "enemy_roles",
+	"tags": [
+	  "enemy",
+      "necromancien"
+	],
+	"ai_tags": [
+	  "setup",
+      "permanent"
+	],
+	"type": "Talisman",
+	"effets_persistants": [
+	  {
+		"type": "attaque",
+		"cible": "soi",
+		"valeur": 1
+	  }
+	],
+	"side": "enemy"
+  }
+]

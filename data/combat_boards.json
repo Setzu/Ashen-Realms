@@ -1,0 +1,11 @@
+[
+  {"id": "combat_board_01", "path": "res://assets/backgrounds/combat_boards/combat_board_01.png"},
+  {"id": "combat_board_02", "path": "res://assets/backgrounds/combat_boards/combat_board_02.png"},
+  {"id": "combat_board_03", "path": "res://assets/backgrounds/combat_boards/combat_board_03.png"},
+  {"id": "combat_board_04", "path": "res://assets/backgrounds/combat_boards/combat_board_04.png"},
+  {"id": "combat_board_05", "path": "res://assets/backgrounds/combat_boards/combat_board_05.png"},
+  {"id": "combat_board_06", "path": "res://assets/backgrounds/combat_boards/combat_board_06.png"},
+  {"id": "combat_board_07", "path": "res://assets/backgrounds/combat_boards/combat_board_07.png"},
+  {"id": "combat_board_08", "path": "res://assets/backgrounds/combat_boards/combat_board_08.png"},
+  {"id": "combat_board_10", "path": "res://assets/backgrounds/combat_boards/combat_board_10.png"}
+]

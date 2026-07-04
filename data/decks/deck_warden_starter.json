@@ -1,0 +1,30 @@
+{
+  "id": "deck_warden_starter",
+  "name": "Deck d'Initiation du Veilleur",
+  "description": "Deck préconstruit : 1 héros et 20 cartes pour découvrir la boucle de combat.",
+  "side": "player",
+  "modifiable": false,
+  "hero_id": "hero_warden",
+  "card_ids": [
+	"strike",
+	"guard",
+	"hex",
+	"rupture_defensive",
+	"voile_d_ombre",
+	"eclat_stellaire",
+	"cendres_brulantes",
+	"stalactites",
+	"etincelle_vive",
+	"morsure_des_braises",
+	"pas_dans_la_brume",
+	"lueur_reparatrice",
+	"entaille_rituelle",
+	"faille_cassante",
+	"sceau_egide",
+	"purge_cendree",
+	"dague_noire",
+	"cuirasse_de_givre",
+	"talisman_fendu",
+    "talisman_fendu"
+  ]
+}

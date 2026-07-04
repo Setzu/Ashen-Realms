@@ -1,0 +1,28 @@
+{
+  "id": "enemy_deck_bell_bearer",
+  "name": "Office du Porte-Cloches",
+  "side": "enemy",
+  "modifiable": false,
+  "card_ids": [
+    "enemy_silent_cut",
+    "enemy_silent_cut",
+    "enemy_knell",
+    "enemy_knell",
+    "enemy_knell",
+    "enemy_glass_shard",
+    "enemy_glass_shard",
+    "enemy_resonant_guard",
+    "enemy_silent_refrain",
+    "enemy_echo_idol",
+    "enemy_silent_cut",
+    "enemy_silent_cut",
+    "enemy_knell",
+    "enemy_knell",
+    "enemy_knell",
+    "enemy_glass_shard",
+    "enemy_glass_shard",
+    "enemy_resonant_guard",
+    "enemy_silent_refrain",
+    "enemy_echo_idol"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "enemy_deck_voiceless_choir",
+  "name": "Hymne du Choeur Sans Voix",
+  "side": "enemy",
+  "modifiable": false,
+  "card_ids": [
+    "enemy_silent_cut",
+    "enemy_silent_cut",
+    "enemy_silent_cut",
+    "enemy_glass_shard",
+    "enemy_glass_shard",
+    "enemy_silent_weakness",
+    "enemy_silent_weakness",
+    "enemy_resonant_guard",
+    "enemy_knell",
+    "enemy_echo_idol",
+    "enemy_silent_cut",
+    "enemy_silent_cut",
+    "enemy_silent_cut",
+    "enemy_glass_shard",
+    "enemy_glass_shard",
+    "enemy_silent_weakness",
+    "enemy_silent_weakness",
+    "enemy_resonant_guard",
+    "enemy_knell",
+    "enemy_echo_idol"
+  ]
+}
